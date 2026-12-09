@@ -1,13 +1,13 @@
-package com.suseong01.bite_back;
+package com.suseong01.bite;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class BiteBackApplication {
+public class BiteApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(BiteBackApplication.class, args);
+		SpringApplication.run(BiteApplication.class, args);
 	}
 
 }
