@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 회원(본인) |
 | 기능 목적 | 내 리뷰 지도(S13) 상단에 내가 쓴 리뷰의 평균 별점과 리뷰 수를 보여 준다. 연도·음식 종류 필터와 선택한 지역이 바뀌면 지도와 같은 조건으로 다시 계산해, 지도 위 핀 수와 요약 숫자가 항상 일치하게 한다. |
-| 연결 API | [API-MYP-011](../../../../../../../Downloads/docs/apis/myp/API-MYP-011.md) |
+| 연결 API | [API-MYP-011](../../apis/myp/API-MYP-011.md) |
 
 ## 실행 조건
 - 시작 조건: 내 리뷰 지도(S13)에 들어오거나 필터·선택 지역이 바뀐다.
@@ -38,7 +38,7 @@
 ## 연관 기능
 - 선행: [FUNC-MYP-010](FUNC-MYP-010.md) 지역별 묶음 집계, [FUNC-MYP-006](FUNC-MYP-006.md) 내 리뷰 지도 조회 (같은 필터 상태 공유)
 - 후행: 없음
-- 결합 API: [API-MYP-011](../../../../../../../Downloads/docs/apis/myp/API-MYP-011.md) (GET /api/me/review-map/summary). 응답 {avgRating: Number|null, reviewCount: Integer}
+- 결합 API: [API-MYP-011](../../apis/myp/API-MYP-011.md) (GET /api/me/review-map/summary). 응답 {avgRating: Number|null, reviewCount: Integer}
 - 다른 기능의 책임: 지도 필터 UI 상태 관리는 프론트가 맡는다.
 
 ## 수용 기준

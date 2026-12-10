@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 회원(본인) |
 | 기능 목적 | 내가 저장한 가고 싶은 곳을 지도 위 핀으로 보여 준다(내 맛집 지도). 핀은 기본 카테고리별 아이콘으로 구분하고, 핀을 누르면 가게 이름과 내 저장 메모를 보여 준다. 좌표가 없는 가게는 핀에서 빼고 그 수를 안내한다. |
-| 연결 API | [API-MYP-005](../../../../../../../Downloads/docs/apis/myp/API-MYP-005.md) |
+| 연결 API | [API-MYP-005](../../apis/myp/API-MYP-005.md) |
 
 ## 실행 조건
 - 시작 조건: 회원이 MY(S09) "가고 싶은 곳" 탭에서 지도 보기로 전환하거나 카테고리 필터를 바꾼다.
@@ -44,7 +44,7 @@
 ## 연관 기능
 - 선행: [FUNC-MYP-001](FUNC-MYP-001.md) 가게 저장
 - 후행: 가게 상세 이동, [FUNC-MYP-002](FUNC-MYP-002.md) 저장 해제·메모 수정
-- 결합 API: [API-MYP-005](../../../../../../../Downloads/docs/apis/myp/API-MYP-005.md) (GET /api/me/pins). 응답 {items[], excludedCount}
+- 결합 API: [API-MYP-005](../../apis/myp/API-MYP-005.md) (GET /api/me/pins). 응답 {items[], excludedCount}
 - 다른 기능의 책임:
   - 가게 좌표 확보(지오코딩)는 STORE 도메인 가게 동기화가 맡는다.
   - 내가 리뷰한 가게 지도는 [FUNC-MYP-006](FUNC-MYP-006.md) 내 리뷰 지도 조회가 맡는다.

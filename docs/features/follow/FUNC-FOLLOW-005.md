@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 회원 |
 | 기능 목적 | 팔로우 목록 화면 상단 검색칸에 닉네임 일부를 입력하면 전체 회원(팔로우 여부와 무관) 중 부분 일치하는 회원을 보여 주고, 결과에서 바로 팔로우·언팔로우하게 한다. 리뷰어 프로필이 MVP에서 빠져 있으므로 새 리뷰어를 찾는 주된 경로다. |
-| 연결 API | [API-FOLLOW-005](../../../../../../../Downloads/docs/apis/follow/API-FOLLOW-005.md) |
+| 연결 API | [API-FOLLOW-005](../../apis/follow/API-FOLLOW-005.md) |
 
 ## 실행 조건
 - 시작 조건: 팔로우 목록 화면(S14) 검색칸에 입력(300ms 디바운스)
@@ -41,7 +41,7 @@
 ## 연관 기능
 - 화면: [FUNC-FOLLOW-002](FUNC-FOLLOW-002.md) 팔로워·팔로잉 목록
 - 후행: [FUNC-FOLLOW-001](FUNC-FOLLOW-001.md) 팔로우·언팔로우
-- 결합 API: [API-FOLLOW-005](../../../../../../../Downloads/docs/apis/follow/API-FOLLOW-005.md)
+- 결합 API: [API-FOLLOW-005](../../apis/follow/API-FOLLOW-005.md)
 - 결합 계약: 응답 항목은 팔로워·팔로잉 목록과 같은 회원 요약 구조다.
 - 다른 기능의 책임:
   - 닉네임 규칙(길이·중복)은 AUTH 도메인의 책임이다.

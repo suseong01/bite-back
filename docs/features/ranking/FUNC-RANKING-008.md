@@ -37,7 +37,7 @@
 ## 연관 기능
 - 같은 단계: [FUNC-RANKING-007](FUNC-RANKING-007.md) 가게 가중 평점 계산
 - 후행: [FUNC-RANKING-009](FUNC-RANKING-009.md) 평점 조회·갱신 시각
-- 결합 계약: 가게 상세 API [API-STORE-005](../../../../../../../Downloads/docs/apis/store/API-STORE-005.md) `score.rawAvg`, `score.ratingDist`(8개 키 Object)로 노출된다.
+- 결합 계약: 가게 상세 API [API-STORE-005](../../apis/store/API-STORE-005.md) `score.rawAvg`, `score.ratingDist`(8개 키 Object)로 노출된다.
 - 다른 기능의 책임:
   - 화면 막대 그리기는 프론트의 책임이다.
 

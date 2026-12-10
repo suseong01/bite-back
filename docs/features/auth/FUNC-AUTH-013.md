@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 회원 |
 | 기능 목적 | 회원이 프로필 사진을 올리거나 바꾸고, 지워서 기본 이미지로 되돌린다. 사진은 위치 정보(EXIF)를 지운 뒤 S3에 저장하고, DB에는 S3 키만 둔다. |
-| 연결 API | [API-AUTH-015](../../../../../../../Downloads/docs/apis/auth/API-AUTH-015.md), [API-AUTH-016](../../../../../../../Downloads/docs/apis/auth/API-AUTH-016.md) |
+| 연결 API | [API-AUTH-015](../../apis/auth/API-AUTH-015.md), [API-AUTH-016](../../apis/auth/API-AUTH-016.md) |
 
 ## 실행 조건
 - 시작 조건: 회원 정보 수정 화면(S09)에서 "사진 변경" 또는 "기본 이미지로"를 누른다.

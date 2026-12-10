@@ -6,7 +6,7 @@
 | 기능 유형 | 배치·예약 처리 |
 | 실행 주체 | System |
 | 기능 목적 | 가게 주소에서 시도·시군구를 읽어 지역 트리의 시군구(`SIGUNGU`)에 연결하고, 전국 → 시도 → 시군구 지역 트리를 조회 API로 제공한다. 목록 지역 필터, 랭킹·BITE 100 지역 탭, 내 리뷰 지도 묶음의 기준이 된다. |
-| 연결 API | [API-COMMON-002](../../../../../../../Downloads/docs/apis/common/API-COMMON-002.md) |
+| 연결 API | [API-COMMON-002](../../apis/common/API-COMMON-002.md) |
 
 ## 실행 조건
 - 시작 조건: 가게 동기화에서 신규 가게이거나 주소가 바뀐 가게를 처리할 때, 화면이 지역 트리를 요청할 때
@@ -37,7 +37,7 @@
 ## 연관 기능
 - 선행: [FUNC-STORE-001](../store/FUNC-STORE-001.md)
 - 후행: [FUNC-STORE-004](../store/FUNC-STORE-004.md), [FUNC-RANKING-002](../ranking/FUNC-RANKING-002.md)
-- 결합 API: [API-COMMON-002](../../../../../../../Downloads/docs/apis/common/API-COMMON-002.md)
+- 결합 API: [API-COMMON-002](../../apis/common/API-COMMON-002.md)
 - 다른 기능의 책임:
   - 지역별 랭킹 계산: RANKING 도메인
 

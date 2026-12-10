@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 관리자(요청), System(비동기 처리) |
 | 기능 목적 | 가게 데이터는 매일 새벽 공공데이터 동기화 배치([FUNC-STORE-001](../store/FUNC-STORE-001.md))로 반영되지만, 새벽 배치가 실패했거나 공공데이터 쪽 수정이 확인되어 다음 날까지 기다릴 수 없을 때 관리자가 같은 동기화를 즉시 실행한다. 동기화 로직은 새벽 배치와 완전히 같고, 실행 주체만 관리자로 기록된다. 동기화는 가게 원본만 바꾸므로 평점·랭킹에 반영하려면 관리자가 이어서 평점 배치를 실행한다([FUNC-ADMIN-004](FUNC-ADMIN-004.md)). |
-| 연결 API | [API-ADMIN-001](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-001.md) |
+| 연결 API | [API-ADMIN-001](../../apis/admin/API-ADMIN-001.md) |
 
 ## 실행 조건
 - 시작 조건: 관리자가 배치 관리 화면(S12)에서 "가게 데이터 동기화"를 실행한다.
@@ -45,8 +45,8 @@
 - 폐업 반영: [FUNC-STORE-002](../store/FUNC-STORE-002.md)
 - 후행(선택): [FUNC-ADMIN-004](FUNC-ADMIN-004.md) 배치 수동 실행 및 실행 이력 조회
 - 결합 API:
-  - [API-ADMIN-001](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-001.md) `POST /api/admin/batch-jobs` `{ "jobName": "STORE_SYNC" }`
-  - 이력 조회는 [API-ADMIN-002](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-002.md)를 쓴다.
+  - [API-ADMIN-001](../../apis/admin/API-ADMIN-001.md) `POST /api/admin/batch-jobs` `{ "jobName": "STORE_SYNC" }`
+  - 이력 조회는 [API-ADMIN-002](../../apis/admin/API-ADMIN-002.md)를 쓴다.
 - 다른 기능의 책임:
   - 동기화 세부 규칙(변경분 판단, 좌표 변환, 카테고리·지역 매핑, 카카오 매칭)은 [FUNC-STORE-001](../store/FUNC-STORE-001.md)의 책임이다.
 

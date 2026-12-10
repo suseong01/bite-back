@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 회원 |
 | 기능 목적 | 로그인한 회원이 닉네임을 바꾸고, 비밀번호가 있는 회원은 현재 비밀번호를 확인한 뒤 새 비밀번호로 바꾼다. 비밀번호를 바꾸면 모든 기기의 Refresh Token을 폐기한다. |
-| 연결 API | [API-AUTH-010](../../../../../../../Downloads/docs/apis/auth/API-AUTH-010.md), [API-AUTH-011](../../../../../../../Downloads/docs/apis/auth/API-AUTH-011.md) |
+| 연결 API | [API-AUTH-010](../../apis/auth/API-AUTH-010.md), [API-AUTH-011](../../apis/auth/API-AUTH-011.md) |
 
 ## 실행 조건
 - 시작 조건: 회원 정보 수정 화면(S09)에서 닉네임 "저장" 또는 "비밀번호 변경"을 누른다.

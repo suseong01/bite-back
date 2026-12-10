@@ -6,7 +6,7 @@
 | 기능 유형 | 배치·예약 처리 |
 | 실행 주체 | System(매년 정해진 날 자동 실행), 관리자(수동 실행 요청) |
 | 기능 목적 | 연 1회 정해진 날 스케줄러가 자동으로 실행하거나 관리자가 선정 연도를 지정해 수동으로 실행하면, 그 시점의 최신 실시간 랭킹(REALTIME)을 기준으로 지역 × 분야 조합마다 상위 100곳을 BITE 100으로 지명해 `bite100_award`에 저장한다. 선정 결과는 1년 동안 바꾸지 않으며, 랭킹이 매일 바뀌어도 BITE 100 명단과 배지는 그대로 유지된다. 직전 연도에도 같은 조합에 선정된 가게는 연속 선정 횟수를 함께 기록한다. |
-| 연결 API | [API-ADMIN-001](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-001.md) |
+| 연결 API | [API-ADMIN-001](../../apis/admin/API-ADMIN-001.md) |
 
 ## 실행 조건
 - 시작 조건(자동): 설정된 선정일·시각(`bite100.schedule`, 기본값 매년 1월 2일 04:00 KST)에 스케줄러가 `year = 실행 연도 - 1`로 실행한다. 일 배치(02:00 시작)가 끝난 뒤가 되도록 시각을 정한다.
@@ -51,7 +51,7 @@
 - 선행: [FUNC-RANKING-002](../ranking/FUNC-RANKING-002.md)
 - 실행 경로: 스케줄러(자동), [FUNC-ADMIN-004](../admin/FUNC-ADMIN-004.md)(수동)
 - 후행: [FUNC-AWARD-002](FUNC-AWARD-002.md) 연도별 선정 명단 조회, [FUNC-AWARD-003](FUNC-AWARD-003.md) 선정 뱃지
-- 결합 API: [API-ADMIN-001](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-001.md) 요청 `jobName=BITE100`, `year` 필수. 응답 `{ jobId, jobName, status: "RUNNING" }`.
+- 결합 API: [API-ADMIN-001](../../apis/admin/API-ADMIN-001.md) 요청 `jobName=BITE100`, `year` 필수. 응답 `{ jobId, jobName, status: "RUNNING" }`.
 - 결합 계약: 배치 이력 `job_name`은 `BITE100`이다.
 - 다른 기능의 책임:
   - 실행 API의 권한·중복 실행 확인 응답은 ADMIN 도메인([FUNC-ADMIN-004](../admin/FUNC-ADMIN-004.md))의 책임이다.

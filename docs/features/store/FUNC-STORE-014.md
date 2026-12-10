@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 비회원, 회원 |
 | 기능 목적 | 혼밥·데이트·노포처럼 상황별 테마를 홈 아이콘으로 보여 주고, 테마를 고르면 그 테마로 묶인 영업 중 가게를 평점순으로 보여 준다. 테마와 가게 연결은 운영자가 직접 고른 큐레이션 데이터다. |
-| 연결 API | [API-STORE-008](../../../../../../../Downloads/docs/apis/store/API-STORE-008.md), [API-STORE-009](../../../../../../../Downloads/docs/apis/store/API-STORE-009.md) |
+| 연결 API | [API-STORE-008](../../apis/store/API-STORE-008.md), [API-STORE-009](../../apis/store/API-STORE-009.md) |
 
 ## 실행 조건
 - 시작 조건: 홈(S01) 진입 시 테마 목록 조회, 테마 아이콘 선택 시 테마 가게 목록 조회(S03)

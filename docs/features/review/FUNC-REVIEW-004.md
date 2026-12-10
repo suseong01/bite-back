@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 회원(본인) |
 | 기능 목적 | 본인이 쓴 리뷰를 실제로 삭제한다. 리뷰에 딸린 메뉴·사진·북마크·신고·반영도 행이 함께 지워지고 사진 S3 객체도 지운다. 가게 평점과 랭킹은 다음 새벽 배치에서 반영된다. 삭제 후 같은 가게에 다시 리뷰를 쓸 수 있다. |
-| 연결 API | [API-REVIEW-006](../../../../../../../Downloads/docs/apis/review/API-REVIEW-006.md) |
+| 연결 API | [API-REVIEW-006](../../apis/review/API-REVIEW-006.md) |
 
 ## 실행 조건
 - 시작 조건: 회원이 리뷰 상세·가게 상세(S04)의 내 리뷰·MY(S09) 내 리뷰 목록에서 삭제를 누르고 확인한다.
@@ -45,7 +45,7 @@
 ## 연관 기능
 - 선행: [FUNC-REVIEW-001](FUNC-REVIEW-001.md) 리뷰 작성
 - 후행: [FUNC-RANKING-006](../ranking/FUNC-RANKING-006.md), [FUNC-RANKING-007](../ranking/FUNC-RANKING-007.md)(다음 배치 반영)
-- 결합 API: [API-REVIEW-006](../../../../../../../Downloads/docs/apis/review/API-REVIEW-006.md) (DELETE /api/reviews/{reviewId})
+- 결합 API: [API-REVIEW-006](../../apis/review/API-REVIEW-006.md) (DELETE /api/reviews/{reviewId})
 - 다른 기능의 책임: 관리자 숨김은 ADMIN 도메인이 맡는다.
 
 ## 수용 기준

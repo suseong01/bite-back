@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 회원(본인) |
 | 기능 목적 | 본인이 쓴 리뷰의 별점·본문·먹은 메뉴·특화 카테고리·사진 구성과 순서를 고친다. 수정 화면을 채우기 위한 리뷰 상세 조회도 이 기능에 포함한다(상세 조회는 비회원도 가능). 위치 인증은 다시 하지 않는다. |
-| 연결 API | [API-REVIEW-005](../../../../../../../Downloads/docs/apis/review/API-REVIEW-005.md), [API-REVIEW-004](../../../../../../../Downloads/docs/apis/review/API-REVIEW-004.md) |
+| 연결 API | [API-REVIEW-005](../../apis/review/API-REVIEW-005.md), [API-REVIEW-004](../../apis/review/API-REVIEW-004.md) |
 
 ## 실행 조건
 - 시작 조건: 회원이 내 리뷰 목록·리뷰 상세·내 리뷰 지도(S13)에서 수정을 누르고, 리뷰 작성 화면(S08, 수정 모드)에서 저장한다.
@@ -55,8 +55,8 @@
 - 선행: [FUNC-REVIEW-001](FUNC-REVIEW-001.md) 리뷰 작성
 - 후행: [FUNC-REVIEW-004](FUNC-REVIEW-004.md) 리뷰 삭제, 배치 반영
 - 결합 API:
-  - 상세: [API-REVIEW-004](../../../../../../../Downloads/docs/apis/review/API-REVIEW-004.md) (GET /api/reviews/{reviewId})
-  - 수정: [API-REVIEW-005](../../../../../../../Downloads/docs/apis/review/API-REVIEW-005.md) (PUT /api/reviews/{reviewId})
+  - 상세: [API-REVIEW-004](../../apis/review/API-REVIEW-004.md) (GET /api/reviews/{reviewId})
+  - 수정: [API-REVIEW-005](../../apis/review/API-REVIEW-005.md) (PUT /api/reviews/{reviewId})
 - 다른 기능의 책임: 리뷰 숨김·해제는 ADMIN 도메인이 맡는다.
 
 ## 수용 기준

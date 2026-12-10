@@ -40,7 +40,7 @@
 ## 연관 기능
 - 선행: [FUNC-RANKING-007](FUNC-RANKING-007.md) 가게 가중 평점 계산, [FUNC-RANKING-008](FUNC-RANKING-008.md) 단순 평균·별점 분포 계산
 - 사용처: [FUNC-STORE-008](../store/FUNC-STORE-008.md), 가게 목록·지도·검색(STORE)
-- 결합 계약: 가게 상세 API [API-STORE-005](../../../../../../../Downloads/docs/apis/store/API-STORE-005.md)의 `score` 객체, storeCard의 `weightedScore`·`rawAvg`·`reviewCount`.
+- 결합 계약: 가게 상세 API [API-STORE-005](../../apis/store/API-STORE-005.md)의 `score` 객체, storeCard의 `weightedScore`·`rawAvg`·`reviewCount`.
 - 다른 기능의 책임:
   - 점수 계산은 [FUNC-RANKING-007](FUNC-RANKING-007.md)·[FUNC-RANKING-008](FUNC-RANKING-008.md), 응답 조립·가게 존재 확인은 STORE 도메인의 책임이다.
 

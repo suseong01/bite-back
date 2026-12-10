@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 회원(본인) |
 | 기능 목적 | 내가 리뷰한 가게를 지도에 보여 준다. 진입 직후(축소 배율)에는 지역별(서울은 구, 그 외는 광역) 묶음 원([FUNC-MYP-010](FUNC-MYP-010.md))을 보여 주고, 지역을 고르거나 확대하면 이 기능이 가게별 핀(핀 안에 내 별점)을 내려준다. 핀을 hover(모바일은 탭)하면 가게명·리뷰 작성일·내 별점·첫 사진·리뷰 미리보기 말풍선을 보여 준다. |
-| 연결 API | [API-MYP-010](../../../../../../../Downloads/docs/apis/myp/API-MYP-010.md) |
+| 연결 API | [API-MYP-010](../../apis/myp/API-MYP-010.md) |
 
 ## 실행 조건
 - 시작 조건: 회원이 내 리뷰 지도(S13)에서 지역 묶음을 누르거나, 지도를 확대·이동해 핀 배율이 된다.
@@ -45,7 +45,7 @@
 ## 연관 기능
 - 선행: [FUNC-MYP-010](FUNC-MYP-010.md) 지역별 묶음 집계(지역 묶음 선택)
 - 후행: 리뷰 상세·가게 상세 이동, [FUNC-MYP-009](FUNC-MYP-009.md) 목록 ↔ 지도 연동(목록→지도 강조)
-- 결합 API: [API-MYP-010](../../../../../../../Downloads/docs/apis/myp/API-MYP-010.md) (GET /api/me/review-map/pins). 필터 해석은 클러스터([API-MYP-009](../../../../../../../Downloads/docs/apis/myp/API-MYP-009.md))·요약([API-MYP-011](../../../../../../../Downloads/docs/apis/myp/API-MYP-011.md))과 같다.
+- 결합 API: [API-MYP-010](../../apis/myp/API-MYP-010.md) (GET /api/me/review-map/pins). 필터 해석은 클러스터([API-MYP-009](../../apis/myp/API-MYP-009.md))·요약([API-MYP-011](../../apis/myp/API-MYP-011.md))과 같다.
 - 다른 기능의 책임:
   - 리뷰 작성·숨김은 REVIEW·ADMIN 도메인이 맡는다.
   - 좌표 확보는 STORE 도메인 가게 동기화가 맡는다.

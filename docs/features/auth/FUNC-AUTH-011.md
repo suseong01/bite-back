@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 회원 |
 | 기능 목적 | 본인 확인을 마친 회원을 소프트 삭제로 탈퇴시킨다. 회원 행은 남기되 상태를 `WITHDRAWN`으로 바꾸고 이메일·닉네임을 익명 값으로 바꿔 개인정보를 지우고 같은 값으로 다시 가입할 수 있게 한다. 구글 연결, Refresh Token, 프로필 사진을 지우고, 리뷰·팔로우 등 활동 기록은 남기되 모든 조회에서 뺀다. |
-| 연결 API | [API-AUTH-012](../../../../../../../Downloads/docs/apis/auth/API-AUTH-012.md), [API-AUTH-013](../../../../../../../Downloads/docs/apis/auth/API-AUTH-013.md), [API-AUTH-014](../../../../../../../Downloads/docs/apis/auth/API-AUTH-014.md), [API-AUTH-008](../../../../../../../Downloads/docs/apis/auth/API-AUTH-008.md)(재인증 분기) |
+| 연결 API | [API-AUTH-012](../../apis/auth/API-AUTH-012.md), [API-AUTH-013](../../apis/auth/API-AUTH-013.md), [API-AUTH-014](../../apis/auth/API-AUTH-014.md), [API-AUTH-008](../../apis/auth/API-AUTH-008.md)(재인증 분기) |
 
 ## 실행 조건
 - 시작 조건: 회원 정보 수정 화면(S09) 하단 "탈퇴하기" → 경고 문구 확인

@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 비회원, 회원 |
 | 기능 목적 | 홈 화면에서 선택 지역의 "요즘 뜨는 곳"을 보여 준다. 최근 7일 동안 새 리뷰가 많이 달린 가게 Top10과, 같은 기간 리뷰에 많이 등장한 메뉴·테마 키워드 칩(예: # 연말 모임, # 하이볼)을 함께 돌려준다. 순위 변동(▲·NEW)은 어제 트렌드와 비교한다. 계산은 랭킹 배치([FUNC-RANKING-002](FUNC-RANKING-002.md))가 하고 이 기능은 저장된 결과를 읽는다. |
-| 연결 API | [API-RANKING-002](../../../../../../../Downloads/docs/apis/ranking/API-RANKING-002.md) |
+| 연결 API | [API-RANKING-002](../../apis/ranking/API-RANKING-002.md) |
 
 ## 실행 조건
 - 시작 조건: 홈(S01) 진입 또는 홈 지역 변경
@@ -43,7 +43,7 @@
 ## 연관 기능
 - 선행: [FUNC-RANKING-002](FUNC-RANKING-002.md) 랭킹 산출
 - 연계: 홈 실시간 리뷰 띠 [FUNC-REVIEW-008](../review/FUNC-REVIEW-008.md), [FUNC-RANKING-003](FUNC-RANKING-003.md) 랭킹 조회
-- 결합 API: [API-RANKING-002](../../../../../../../Downloads/docs/apis/ranking/API-RANKING-002.md) (`GET /api/rankings/trend`)
+- 결합 API: [API-RANKING-002](../../apis/ranking/API-RANKING-002.md) (`GET /api/rankings/trend`)
 - 결합 계약: `keywords[].themeId`는 THEME일 때만 값이 있으며 테마 가게 목록 API의 `themeId`로 그대로 넘긴다.
 - 다른 기능의 책임:
   - 트렌드·키워드 계산과 저장은 [FUNC-RANKING-002](FUNC-RANKING-002.md)의 책임이다.

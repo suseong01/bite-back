@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 비회원 |
 | 기능 목적 | 구글 OAuth 2.0으로 본인을 확인해 로그인한다. 처음 오는 구글 계정이면 비밀번호 없는 회원을 자동으로 만든다. 같은 이메일의 자체 계정이 있으면 [FUNC-AUTH-007](FUNC-AUTH-007.md)로 연결한다. 토큰은 URL에 싣지 않고 Refresh 쿠키만 심은 뒤 재발급으로 Access Token을 받는다. |
-| 연결 API | [API-AUTH-007](../../../../../../../Downloads/docs/apis/auth/API-AUTH-007.md), [API-AUTH-008](../../../../../../../Downloads/docs/apis/auth/API-AUTH-008.md) |
+| 연결 API | [API-AUTH-007](../../apis/auth/API-AUTH-007.md), [API-AUTH-008](../../apis/auth/API-AUTH-008.md) |
 
 ## 실행 조건
 - 시작 조건: 로그인·회원가입 화면(S10)에서 "구글로 계속하기"를 누른다.
@@ -48,7 +48,7 @@
 ## 연관 기능
 - 연계: [FUNC-AUTH-007](FUNC-AUTH-007.md) 계정 통합
 - 후행: [FUNC-AUTH-004](FUNC-AUTH-004.md) 토큰 재발급, [FUNC-AUTH-010](FUNC-AUTH-010.md) 소셜 가입자 비밀번호 설정
-- 결합 API: [API-AUTH-007](../../../../../../../Downloads/docs/apis/auth/API-AUTH-007.md), [API-AUTH-008](../../../../../../../Downloads/docs/apis/auth/API-AUTH-008.md), [API-AUTH-005](../../../../../../../Downloads/docs/apis/auth/API-AUTH-005.md)
+- 결합 API: [API-AUTH-007](../../apis/auth/API-AUTH-007.md), [API-AUTH-008](../../apis/auth/API-AUTH-008.md), [API-AUTH-005](../../apis/auth/API-AUTH-005.md)
 - 다른 기능의 책임:
   - 탈퇴 전 구글 재인증: [FUNC-AUTH-011](FUNC-AUTH-011.md)
 

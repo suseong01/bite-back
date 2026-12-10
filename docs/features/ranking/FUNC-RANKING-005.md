@@ -30,7 +30,7 @@ MVP 구현 없음. 확장 시 아래 흐름을 기준으로 한다.
 ## 데이터 및 상태 처리
 - 조회 전용.
 - 읽기: `review`(member_id, store_id)
-- 확장 시 [API-RANKING-001](../../../../../../../Downloads/docs/apis/ranking/API-RANKING-001.md) 응답 `items[]`에 `reviewedByMe: Boolean | null`을 추가한다.
+- 확장 시 [API-RANKING-001](../../apis/ranking/API-RANKING-001.md) 응답 `items[]`에 `reviewedByMe: Boolean | null`을 추가한다.
 
 ## 권한 및 UI 처리
 - 회원 본인의 리뷰 여부만 보여 준다. 다른 회원의 방문 여부는 노출하지 않는다.
@@ -52,6 +52,6 @@ MVP 구현 없음. 확장 시 아래 흐름을 기준으로 한다.
 - 다른 회원의 방문 여부 표시
 
 ## 비고
-- MVP 제외. [API-RANKING-001](../../../../../../../Downloads/docs/apis/ranking/API-RANKING-001.md)에는 현재 이 필드가 없다.
+- MVP 제외. [API-RANKING-001](../../apis/ranking/API-RANKING-001.md)에는 현재 이 필드가 없다.
 - 판단 기준은 visit이 아니라 review 존재 여부다.
 - 확장 시점(MVP 이후 우선순위)

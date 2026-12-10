@@ -43,7 +43,7 @@
 ## 연관 기능
 - 선행: [FUNC-REVIEW-002](FUNC-REVIEW-002.md) 리뷰 사진 업로드 (geo_verified 판정)
 - 후행: [FUNC-REVIEW-001](FUNC-REVIEW-001.md) 리뷰 작성 (저장)
-- 결합 API: 리뷰 작성 API [API-REVIEW-002](../../../../../../../Downloads/docs/apis/review/API-REVIEW-002.md)의 location, photoIds 입력과 locationVerifiedBy 응답
+- 결합 API: 리뷰 작성 API [API-REVIEW-002](../../apis/review/API-REVIEW-002.md)의 location, photoIds 입력과 locationVerifiedBy 응답
 - 다른 기능의 책임:
   - 사진 EXIF 판정은 사진 업로드가 맡는다.
   - 좌표 없는 가게 보정(면제 통로 축소)은 STORE·ADMIN 도메인이 맡는다.

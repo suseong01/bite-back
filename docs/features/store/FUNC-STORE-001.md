@@ -33,7 +33,7 @@
 - 한 건 처리 실패: 그 건만 롤백하고 실패 건으로 기록한다. 나머지는 계속한다.
 - 공공데이터 API 장애: 3회 재시도 후에도 실패하면 `FAILED`로 끝내고 이후 단계(평점 계산 등)를 시작하지 않는다. 다음 실행이 같은 시점부터 다시 받는다.
 - 서버 재시작으로 RUNNING이 남음: 시작 후 설정 시간(기본 3시간)이 지난 `RUNNING`은 `FAILED`로 바꾸고 새로 실행할 수 있게 한다.
-- 관리자가 고친 값: `store.location_fixed_at`이 있는 가게([API-ADMIN-006](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-006.md)로 관리자가 위치를 고친 가게)는 `lat`, `lng`, `geocode_status`를 덮어쓰지 않고 원본 좌표 `src_x`, `src_y`만 갱신한다.
+- 관리자가 고친 값: `store.location_fixed_at`이 있는 가게([API-ADMIN-006](../../apis/admin/API-ADMIN-006.md)로 관리자가 위치를 고친 가게)는 `lat`, `lng`, `geocode_status`를 덮어쓰지 않고 원본 좌표 `src_x`, `src_y`만 갱신한다.
 
 ## 데이터 및 상태 처리
 | 테이블 | 처리 |
@@ -46,11 +46,11 @@
 
 ## 권한 및 UI 처리
 - 사용자 화면은 없다.
-- 수동 실행과 실행 이력 조회는 관리자만 한다([API-ADMIN-001](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-001.md), [API-ADMIN-002](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-002.md)).
+- 수동 실행과 실행 이력 조회는 관리자만 한다([API-ADMIN-001](../../apis/admin/API-ADMIN-001.md), [API-ADMIN-002](../../apis/admin/API-ADMIN-002.md)).
 
 ## 연관 기능
 - 후행: [FUNC-STORE-002](FUNC-STORE-002.md) 폐업 가게 처리, [FUNC-STORE-010](FUNC-STORE-010.md) 공공데이터 좌표를 위경도로 변환, [FUNC-STORE-012](FUNC-STORE-012.md) 이름+주소 정규화 매칭, [FUNC-RANKING-006](../ranking/FUNC-RANKING-006.md)(리뷰어 가중치 산정)
-- 결합 API: [API-ADMIN-001](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-001.md), [API-ADMIN-002](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-002.md)(관리자 API)
+- 결합 API: [API-ADMIN-001](../../apis/admin/API-ADMIN-001.md), [API-ADMIN-002](../../apis/admin/API-ADMIN-002.md)(관리자 API)
 - 다른 기능의 책임:
   - 배치 수동 실행 화면: [FUNC-ADMIN-005](../admin/FUNC-ADMIN-005.md)
   - 카카오 장소 매칭: [FUNC-STORE-012](FUNC-STORE-012.md)

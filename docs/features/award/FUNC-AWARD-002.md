@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 비회원, 회원 |
 | 기능 목적 | BITE 100 화면에서 사용자가 연도 탭을 고르고, 지역 × 분야 카드 중 하나를 눌러 그 조합의 선정 가게 명단을 본다. 명단은 순위 없이 가게 이름 가나다순으로 보여 주어 "100곳 안에 들었다"는 의미만 전달하고, 각 가게에 연속 선정 횟수를 표시한다. 연도 목록, 카드 목록, 명단 세 API로 구성된다. |
-| 연결 API | [API-AWARD-001](../../../../../../../Downloads/docs/apis/award/API-AWARD-001.md), [API-AWARD-002](../../../../../../../Downloads/docs/apis/award/API-AWARD-002.md), [API-AWARD-003](../../../../../../../Downloads/docs/apis/award/API-AWARD-003.md) |
+| 연결 API | [API-AWARD-001](../../apis/award/API-AWARD-001.md), [API-AWARD-002](../../apis/award/API-AWARD-002.md), [API-AWARD-003](../../apis/award/API-AWARD-003.md) |
 
 ## 실행 조건
 - 시작 조건: BITE 100 화면(S06) 진입, 연도 탭·카드 선택, 홈(S01) BITE 100 카드 표시
@@ -42,7 +42,7 @@
 ## 연관 기능
 - 선행: [FUNC-AWARD-001](FUNC-AWARD-001.md) BITE 100 선정 실행
 - 후행: 가게 상세 [FUNC-STORE-008](../store/FUNC-STORE-008.md)
-- 결합 API: [API-AWARD-001](../../../../../../../Downloads/docs/apis/award/API-AWARD-001.md), [API-AWARD-002](../../../../../../../Downloads/docs/apis/award/API-AWARD-002.md), [API-AWARD-003](../../../../../../../Downloads/docs/apis/award/API-AWARD-003.md)
+- 결합 API: [API-AWARD-001](../../apis/award/API-AWARD-001.md), [API-AWARD-002](../../apis/award/API-AWARD-002.md), [API-AWARD-003](../../apis/award/API-AWARD-003.md)
 - 결합 계약: 카드의 `region.regionId`·`category.categoryId`를 명단 API에 그대로 넘긴다.
 - 다른 기능의 책임:
   - 선정 실행은 [FUNC-AWARD-001](FUNC-AWARD-001.md), 가게 카드의 BITE 100 배지는 [FUNC-AWARD-003](FUNC-AWARD-003.md)의 책임이다.

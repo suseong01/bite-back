@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 관리자(요청), System(비동기 처리) |
 | 기능 목적 | 일일 배치는 매일 새벽 스케줄러가 자동으로 돌지만, 실패했거나 데이터를 고친 뒤 바로 다시 계산해야 할 때 관리자가 평점·랭킹 배치를 즉시 실행할 수 있게 한다. BITE 100 선정도 매년 정해진 날 자동으로 실행되지만, 자동 실행이 실패했거나 선정일 전에 먼저 선정해야 할 때 같은 경로로 수동 실행한다. 모든 실행(자동·수동)의 결과는 배치 이력으로 남고, 관리자는 이력 목록에서 진행 상태와 실패 원인을 확인한다. 가게 데이터 동기화(STORE_SYNC)의 수동 실행은 같은 API를 쓰지만 [FUNC-ADMIN-005](FUNC-ADMIN-005.md)에서 다룬다. |
-| 연결 API | [API-ADMIN-001](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-001.md), [API-ADMIN-002](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-002.md) |
+| 연결 API | [API-ADMIN-001](../../apis/admin/API-ADMIN-001.md), [API-ADMIN-002](../../apis/admin/API-ADMIN-002.md) |
 
 ## 실행 조건
 - 시작 조건: 관리자가 배치 관리 화면(S12)에서 작업을 골라 실행하거나, 이력 목록을 연다.
@@ -62,8 +62,8 @@
 - 실행 대상: [FUNC-RANKING-007](../ranking/FUNC-RANKING-007.md), [FUNC-RANKING-002](../ranking/FUNC-RANKING-002.md), [FUNC-AWARD-001](../award/FUNC-AWARD-001.md)
 - 같은 API를 쓰는 기능: [FUNC-ADMIN-005](FUNC-ADMIN-005.md) 가게 데이터 수동 동기화
 - 결합 API:
-  - 실행: [API-ADMIN-001](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-001.md) `POST /api/admin/batch-jobs` `{ jobName, year? }` → `{ jobId, jobName, status, chain, startedAt }`
-  - 이력: [API-ADMIN-002](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-002.md) `GET /api/admin/batch-jobs?jobName&status&page&size`
+  - 실행: [API-ADMIN-001](../../apis/admin/API-ADMIN-001.md) `POST /api/admin/batch-jobs` `{ jobName, year? }` → `{ jobId, jobName, status, chain, startedAt }`
+  - 이력: [API-ADMIN-002](../../apis/admin/API-ADMIN-002.md) `GET /api/admin/batch-jobs?jobName&status&page&size`
 - 결합 계약: `job_name` 값: `STORE_SYNC`, `REVIEWER_WEIGHT`, `STORE_SCORE`, `RANKING`, `BITE100`(수동 실행 가능), 그 외 스케줄러 전용 작업명은 이력에만 나타난다.
 - 다른 기능의 책임:
   - 각 작업의 계산 규칙과 실패 시 결과 처리(예: 랭킹 기준일 행 삭제, BITE 100 롤백)는 RANKING·AWARD 기능의 책임이다.

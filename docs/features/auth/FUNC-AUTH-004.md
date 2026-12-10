@@ -6,7 +6,7 @@
 | 기능 유형 | 자동 처리 |
 | 실행 주체 | 회원 |
 | 기능 목적 | Refresh Token 쿠키로 새 Access Token을 발급하고 Refresh Token도 새로 바꾼다(회전). 사용자가 다시 로그인하지 않아도 최대 14일 동안 로그인 상태를 이어 가게 하고, 탈취된 Refresh Token의 재사용을 막는다. |
-| 연결 API | [API-AUTH-005](../../../../../../../Downloads/docs/apis/auth/API-AUTH-005.md) |
+| 연결 API | [API-AUTH-005](../../apis/auth/API-AUTH-005.md) |
 
 ## 실행 조건
 - 시작 조건: ① API가 `401 TOKEN_EXPIRED`를 돌려줄 때 axios 인터셉터가 자동 호출, ② 새로고침 등으로 메모리의 Access Token이 없을 때 앱 시작 시 호출, ③ 구글 로그인 직후 `/oauth/callback` 화면에서 호출

@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 회원 |
 | 기능 목적 | 회원이 참고하고 싶은 리뷰를 북마크(등록·해제)하고, MY 화면에서 북마크한 리뷰를 모아 본다. 등록·해제는 멱등으로 처리해 버튼을 여러 번 눌러도 최종 상태가 요청과 같다. |
-| 연결 API | [API-MYP-007](../../../../../../../Downloads/docs/apis/myp/API-MYP-007.md), [API-MYP-008](../../../../../../../Downloads/docs/apis/myp/API-MYP-008.md), [API-MYP-006](../../../../../../../Downloads/docs/apis/myp/API-MYP-006.md) |
+| 연결 API | [API-MYP-007](../../apis/myp/API-MYP-007.md), [API-MYP-008](../../apis/myp/API-MYP-008.md), [API-MYP-006](../../apis/myp/API-MYP-006.md) |
 
 ## 실행 조건
 - 시작 조건: 회원이 리뷰 카드(가게 상세 S04, 피드, 타인 프로필 S14 등)의 북마크 버튼을 누르거나 MY(S09) "북마크한 리뷰" 탭을 연다.
@@ -56,8 +56,8 @@
 - 선행: REVIEW 도메인 리뷰 목록·상세 조회(리뷰 카드 노출)
 - 후행: 북마크 목록에서 가게 상세·리뷰 상세 이동
 - 결합 API:
-  - 등록·해제: [API-MYP-007](../../../../../../../Downloads/docs/apis/myp/API-MYP-007.md), [API-MYP-008](../../../../../../../Downloads/docs/apis/myp/API-MYP-008.md)
-  - 목록: [API-MYP-006](../../../../../../../Downloads/docs/apis/myp/API-MYP-006.md) (GET /api/me/review-bookmarks), items[] = reviewCard + bookmarkedAt
+  - 등록·해제: [API-MYP-007](../../apis/myp/API-MYP-007.md), [API-MYP-008](../../apis/myp/API-MYP-008.md)
+  - 목록: [API-MYP-006](../../apis/myp/API-MYP-006.md) (GET /api/me/review-bookmarks), items[] = reviewCard + bookmarkedAt
 - 다른 기능의 책임:
   - 리뷰 숨김 처리는 ADMIN 도메인 신고 처리가 맡는다.
   - expertCategories 계산은 RANKING 도메인 리뷰어 가중치 배치(reviewer_expertise)가 맡는다.

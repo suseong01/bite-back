@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 회원(본인) |
 | 기능 목적 | 내가 저장한 가고 싶은 곳을 가게 카드(storeCard)와 이유 메모, 저장 시각과 함께 페이지 단위로 보여 준다. 기본 카테고리로 거르고 저장일 또는 가중 평점순으로 정렬한다. 폐업 가게도 기록으로 남겨 폐업 표시와 함께 보여 준다. 북마크한 리뷰는 [FUNC-MYP-005](FUNC-MYP-005.md), 내가 쓴 리뷰는 REVIEW 도메인이 따로 맡는다. |
-| 연결 API | [API-MYP-002](../../../../../../../Downloads/docs/apis/myp/API-MYP-002.md) |
+| 연결 API | [API-MYP-002](../../apis/myp/API-MYP-002.md) |
 
 ## 실행 조건
 - 시작 조건: 회원이 MY(S09)의 "가고 싶은 곳" 탭을 열거나 필터·정렬·페이지를 바꾼다.
@@ -46,7 +46,7 @@
 ## 연관 기능
 - 선행: [FUNC-MYP-001](FUNC-MYP-001.md) 가게 저장
 - 후행: [FUNC-MYP-002](FUNC-MYP-002.md) 저장 해제·메모 수정, 가게 상세 이동
-- 결합 API: [API-MYP-002](../../../../../../../Downloads/docs/apis/myp/API-MYP-002.md) (GET /api/me/wishes). items[] = storeCard + {wishId, reason, wishedAt}
+- 결합 API: [API-MYP-002](../../apis/myp/API-MYP-002.md) (GET /api/me/wishes). items[] = storeCard + {wishId, reason, wishedAt}
 - 다른 기능의 책임:
   - weightedScore·rawAvg·reviewCount 계산은 RANKING 도메인 배치(store_score)가 맡는다.
   - badges 구성 규칙은 공통 문서 storeCard 정의를 따른다.

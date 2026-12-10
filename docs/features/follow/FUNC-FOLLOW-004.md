@@ -36,7 +36,7 @@ MVP 구현 없음. 확장 시 아래 흐름을 기준으로 한다.
 
 ## 연관 기능
 - 선행: [FUNC-FOLLOW-001](FUNC-FOLLOW-001.md) 팔로우·언팔로우
-- 연계: 리뷰 피드 [API-REVIEW-007](../../../../../../../Downloads/docs/apis/review/API-REVIEW-007.md)
+- 연계: 리뷰 피드 [API-REVIEW-007](../../apis/review/API-REVIEW-007.md)
 - 결합 계약: 확장 시 응답은 리뷰 피드와 같은 구조다.
 - 다른 기능의 책임:
   - 리뷰 카드 구성은 REVIEW 도메인의 책임이다.

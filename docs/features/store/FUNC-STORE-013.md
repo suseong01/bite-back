@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 회원, 관리자 |
 | 기능 목적 | 공공데이터 반영이 늦어 폐업한 가게가 계속 보이는 문제를 줄이기 위해, 회원이 폐업 의심 가게를 신고하거나 틀린 정보를 제안하게 한다. 관리자가 확인해 받아들이면 폐업 처리한다. 정보 수정 제안은 MVP에서 상태만 관리한다. 신고만으로는 가게 상태를 바꾸지 않는다. |
-| 연결 API | [API-STORE-007](../../../../../../../Downloads/docs/apis/store/API-STORE-007.md) |
+| 연결 API | [API-STORE-007](../../apis/store/API-STORE-007.md) |
 
 ## 실행 조건
 - 시작 조건: 가게 상세(S04) 하단 "정보 수정 제안 / 폐업 신고"를 누른다.
@@ -50,7 +50,7 @@
 ## 연관 기능
 - 선행: [FUNC-STORE-008](FUNC-STORE-008.md) 가게 상세 조회
 - 후행: [FUNC-STORE-002](FUNC-STORE-002.md) 폐업 가게 처리
-- 결합 API: [API-STORE-007](../../../../../../../Downloads/docs/apis/store/API-STORE-007.md), [API-ADMIN-003](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-003.md), [API-ADMIN-004](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-004.md)
+- 결합 API: [API-STORE-007](../../apis/store/API-STORE-007.md), [API-ADMIN-003](../../apis/admin/API-ADMIN-003.md), [API-ADMIN-004](../../apis/admin/API-ADMIN-004.md)
 - 다른 기능의 책임:
   - 신고 처리 화면: ADMIN 도메인
   - 리뷰 신고: REVIEW 도메인(`review_report`)

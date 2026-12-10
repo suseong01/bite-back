@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 비회원, 회원 |
 | 기능 목적 | 가게 상세(S04) 리뷰 탭에 가게의 공개 리뷰를 리뷰 카드(별점·본문·메뉴·사진·리뷰어 프로필과 전문 분야)로 페이지 단위로 보여 준다. 최신순·별점순·반영도순으로 정렬할 수 있고, 로그인했으면 북마크 여부와 내 리뷰 여부를 함께 표시한다. |
-| 연결 API | [API-REVIEW-003](../../../../../../../Downloads/docs/apis/review/API-REVIEW-003.md) |
+| 연결 API | [API-REVIEW-003](../../apis/review/API-REVIEW-003.md) |
 
 ## 실행 조건
 - 시작 조건: 가게 상세(S04)의 리뷰 탭을 열거나 정렬·페이지를 바꾼다.
@@ -44,7 +44,7 @@
 ## 연관 기능
 - 선행: STORE 도메인 가게 상세 조회
 - 후행: [FUNC-REVIEW-003](FUNC-REVIEW-003.md) 리뷰 수정(상세·수정), [FUNC-MYP-005](../myp/FUNC-MYP-005.md)(북마크)
-- 결합 API: [API-REVIEW-003](../../../../../../../Downloads/docs/apis/review/API-REVIEW-003.md) (GET /api/stores/{storeId}/reviews)
+- 결합 API: [API-REVIEW-003](../../apis/review/API-REVIEW-003.md) (GET /api/stores/{storeId}/reviews)
 - 다른 기능의 책임:
   - 반영도 계산은 RANKING 도메인 [FUNC-RANKING-006](../ranking/FUNC-RANKING-006.md)가 맡는다.
   - 리뷰 공감·신고는 MVP 제외다([FUNC-REVIEW-007](FUNC-REVIEW-007.md), [FUNC-REVIEW-010](FUNC-REVIEW-010.md)).

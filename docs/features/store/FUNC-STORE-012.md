@@ -36,7 +36,7 @@
 ## 연관 기능
 - 선행: [FUNC-STORE-001](FUNC-STORE-001.md) 가게 데이터 동기화(일 1회 배치)
 - 후행: [FUNC-STORE-008](FUNC-STORE-008.md) 가게 상세 조회(카카오맵 링크)
-- 결합 API: [API-ADMIN-005](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-005.md), [API-ADMIN-006](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-006.md)(관리자 API)
+- 결합 API: [API-ADMIN-005](../../apis/admin/API-ADMIN-005.md), [API-ADMIN-006](../../apis/admin/API-ADMIN-006.md)(관리자 API)
 - 다른 기능의 책임:
   - 미매칭 가게 수동 처리 화면: ADMIN 도메인
 

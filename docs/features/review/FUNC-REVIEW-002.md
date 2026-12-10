@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 회원 |
 | 기능 목적 | 리뷰에 붙일 사진(한 번에 1~10장, 장당 10MB 이하, jpg·png·webp)을 리뷰 등록 전에 먼저 서버로 올린다. 서버는 EXIF 촬영 위치로 가게 반경 안인지 판정해 결과(geo_verified)와 촬영 시각만 남기고, 위치 정보를 지운 파일을 S3에 저장한 뒤 photoId를 돌려준다. |
-| 연결 API | [API-REVIEW-001](../../../../../../../Downloads/docs/apis/review/API-REVIEW-001.md) |
+| 연결 API | [API-REVIEW-001](../../apis/review/API-REVIEW-001.md) |
 
 ## 실행 조건
 - 시작 조건: 회원이 리뷰 작성·수정 화면(S08)에서 사진을 고른다.
@@ -46,7 +46,7 @@
 
 ## 연관 기능
 - 후행: [FUNC-REVIEW-001](FUNC-REVIEW-001.md) 리뷰 작성, [FUNC-REVIEW-003](FUNC-REVIEW-003.md) 리뷰 수정, [FUNC-REVIEW-011](FUNC-REVIEW-011.md) 방문 위치 인증(PHOTO 판정)
-- 결합 API: [API-REVIEW-001](../../../../../../../Downloads/docs/apis/review/API-REVIEW-001.md) (POST /api/review-photos)
+- 결합 API: [API-REVIEW-001](../../apis/review/API-REVIEW-001.md) (POST /api/review-photos)
 - 다른 기능의 책임:
   - 리뷰당 10장 제한은 리뷰 작성·수정이 photoIds 개수와 DB 제약으로 막는다.
   - 미연결 사진 정리는 배치가 맡는다.

@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 회원 |
 | 기능 목적 | 회원이 가고 싶은 가게를 "가고 싶은 곳"에 저장하고, 왜 가고 싶은지 이유 메모를 남긴다. 저장 목록은 간 곳·안 간 곳으로 나누지 않는 하나의 목록이다. 저장 결과는 저장 목록, 저장 지도 핀, 가게 상세의 저장 상태 표시에 쓰인다. |
-| 연결 API | [API-MYP-001](../../../../../../../Downloads/docs/apis/myp/API-MYP-001.md) |
+| 연결 API | [API-MYP-001](../../apis/myp/API-MYP-001.md) |
 
 ## 실행 조건
 - 시작 조건: 회원이 가게 상세(S04) 또는 가게 카드의 저장(하트) 버튼을 누른다.
@@ -45,7 +45,7 @@
 ## 연관 기능
 - 선행: STORE 도메인 가게 상세 조회(my.wished·my.wishId 확인)
 - 후행: [FUNC-MYP-002](FUNC-MYP-002.md) 저장 해제·메모 수정, [FUNC-MYP-003](FUNC-MYP-003.md) 저장 목록, [FUNC-MYP-004](FUNC-MYP-004.md) 저장 지도 핀 표시
-- 결합 API: [API-MYP-001](../../../../../../../Downloads/docs/apis/myp/API-MYP-001.md) (POST /api/me/wishes). 응답 wishId는 해제([API-MYP-004](../../../../../../../Downloads/docs/apis/myp/API-MYP-004.md))와 메모 수정([API-MYP-003](../../../../../../../Downloads/docs/apis/myp/API-MYP-003.md))의 경로 값이다.
+- 결합 API: [API-MYP-001](../../apis/myp/API-MYP-001.md) (POST /api/me/wishes). 응답 wishId는 해제([API-MYP-004](../../apis/myp/API-MYP-004.md))와 메모 수정([API-MYP-003](../../apis/myp/API-MYP-003.md))의 경로 값이다.
 - 다른 기능의 책임:
   - 가게 상세의 저장 상태(my) 계산은 STORE 도메인 가게 상세 조회가 맡는다.
   - 제재 판정은 공통 처리(제재 확인)가 맡는다.

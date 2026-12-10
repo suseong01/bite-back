@@ -15,9 +15,9 @@
 
 ## 기본 처리 흐름
 1. 프론트가 카드의 가게 좌표를 지도 중심으로 잡고 핀 배율까지 확대한다.
-2. 이동한 화면 영역(sw/ne)과 현재 필터로 핀 조회([API-MYP-010](../../../../../../../Downloads/docs/apis/myp/API-MYP-010.md))를 호출한다.
+2. 이동한 화면 영역(sw/ne)과 현재 필터로 핀 조회([API-MYP-010](../../apis/myp/API-MYP-010.md))를 호출한다.
 3. 응답에서 같은 storeId 핀을 찾아 강조(크게·색 변경)하고 말풍선을 연다.
-4. 요약([API-MYP-011](../../../../../../../Downloads/docs/apis/myp/API-MYP-011.md))은 지역 선택이 없으므로 필터 기준 그대로 둔다.
+4. 요약([API-MYP-011](../../apis/myp/API-MYP-011.md))은 지역 선택이 없으므로 필터 기준 그대로 둔다.
 
 ## 대체 및 예외 흐름
 | 상황 | 처리 |
@@ -40,8 +40,8 @@
 - 선행: [FUNC-REVIEW-009](../review/FUNC-REVIEW-009.md)
 - 후행: [FUNC-MYP-006](FUNC-MYP-006.md) 내 리뷰 지도 조회
 - 결합 API:
-  - 내 리뷰 목록([API-REVIEW-009](../../../../../../../Downloads/docs/apis/review/API-REVIEW-009.md)) 카드의 store.lat·store.lng를 쓴다. null이면 핀 아이콘을 비활성화한다.
-  - 핀 조회: [API-MYP-010](../../../../../../../Downloads/docs/apis/myp/API-MYP-010.md)의 swLat·swLng·neLat·neLng 모드
+  - 내 리뷰 목록([API-REVIEW-009](../../apis/review/API-REVIEW-009.md)) 카드의 store.lat·store.lng를 쓴다. null이면 핀 아이콘을 비활성화한다.
+  - 핀 조회: [API-MYP-010](../../apis/myp/API-MYP-010.md)의 swLat·swLng·neLat·neLng 모드
 - 다른 기능의 책임: 핀 데이터와 말풍선 내용은 [FUNC-MYP-006](FUNC-MYP-006.md)가 맡는다.
 
 ## 수용 기준

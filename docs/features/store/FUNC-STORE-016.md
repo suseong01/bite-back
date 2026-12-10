@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 비회원, 회원 |
 | 기능 목적 | 최근 검색어(최대 10개)와 최근 본 가게(최대 20개)를 저장해 검색 화면에서 다시 쓰게 한다. 회원은 서버(`search_history`, `recent_view`)에, 비회원은 브라우저 localStorage에 저장한다. |
-| 연결 API | [API-STORE-010](../../../../../../../Downloads/docs/apis/store/API-STORE-010.md), [API-STORE-011](../../../../../../../Downloads/docs/apis/store/API-STORE-011.md), [API-STORE-012](../../../../../../../Downloads/docs/apis/store/API-STORE-012.md), [API-STORE-013](../../../../../../../Downloads/docs/apis/store/API-STORE-013.md) |
+| 연결 API | [API-STORE-010](../../apis/store/API-STORE-010.md), [API-STORE-011](../../apis/store/API-STORE-011.md), [API-STORE-012](../../apis/store/API-STORE-012.md), [API-STORE-013](../../apis/store/API-STORE-013.md) |
 
 ## 실행 조건
 - 시작 조건: 검색 확정(엔터), 가게 상세 조회, 검색 화면(S02) 진입, 검색어 삭제 버튼

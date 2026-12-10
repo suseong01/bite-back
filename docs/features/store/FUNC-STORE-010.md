@@ -21,7 +21,7 @@
 ## 대체 및 예외 흐름
 - 원본 좌표 없음: `lat`, `lng`를 `NULL`, `geocode_status=MISSING`.
 - 변환 결과가 국내 범위 밖·변환 오류: `NULL`, `geocode_status=FAILED`.
-- MISSING·FAILED 가게: 지도·내 주변에서 빠지고, 관리자 미매칭 목록([API-ADMIN-005](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-005.md))에서 직접 위치를 입력할 수 있다.
+- MISSING·FAILED 가게: 지도·내 주변에서 빠지고, 관리자 미매칭 목록([API-ADMIN-005](../../apis/admin/API-ADMIN-005.md))에서 직접 위치를 입력할 수 있다.
 - 관리자가 고친 가게: 원본 좌표가 바뀌어도 `lat`, `lng`를 덮지 않는다.
 
 ## 데이터 및 상태 처리
@@ -36,9 +36,9 @@
 ## 연관 기능
 - 선행: [FUNC-STORE-001](FUNC-STORE-001.md) 가게 데이터 동기화(일 1회 배치)
 - 후행: [FUNC-STORE-006](FUNC-STORE-006.md) 지도 범위 조회, [FUNC-STORE-007](FUNC-STORE-007.md) 내 주변 조회
-- 결합 API: [API-STORE-003](../../../../../../../Downloads/docs/apis/store/API-STORE-003.md), [API-STORE-004](../../../../../../../Downloads/docs/apis/store/API-STORE-004.md)는 `geocode_status=OK`인 가게만 쓴다.
+- 결합 API: [API-STORE-003](../../apis/store/API-STORE-003.md), [API-STORE-004](../../apis/store/API-STORE-004.md)는 `geocode_status=OK`인 가게만 쓴다.
 - 다른 기능의 책임:
-  - 좌표 수동 보정: ADMIN 도메인([API-ADMIN-006](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-006.md))
+  - 좌표 수동 보정: ADMIN 도메인([API-ADMIN-006](../../apis/admin/API-ADMIN-006.md))
 
 ## 수용 기준
 - AC-STORE-010-01: 원본 좌표가 있는 가게는 위경도가 저장되고 지도에서 실제 주소 위치(오차 수십 m 이내)에 찍힌다.

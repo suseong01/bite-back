@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 비회원, 회원 |
 | 기능 목적 | 영업 중인 가게를 지역·기본/특화 카테고리·가중 평점 범위·최소 리뷰 수·외부 수상·가게 이름으로 거르고, 가중 평점·단순 평균·리뷰 수·등록일로 정렬해 가게 카드(storeCard) 목록을 페이지 단위로 보여 준다. 검색 결과 화면도 이 기능을 쓴다. |
-| 연결 API | [API-STORE-001](../../../../../../../Downloads/docs/apis/store/API-STORE-001.md) |
+| 연결 API | [API-STORE-001](../../apis/store/API-STORE-001.md) |
 
 ## 실행 조건
 - 시작 조건: 탐색 화면(S03) 진입·필터 변경·스크롤, 검색(S02)에서 엔터, 홈(S01) 카테고리 아이콘 선택
@@ -43,7 +43,7 @@
 - 선행: [FUNC-STORE-001](FUNC-STORE-001.md) 가게 데이터 동기화(일 1회 배치), [FUNC-RANKING-007](../ranking/FUNC-RANKING-007.md)
 - 연계: [FUNC-STORE-005](FUNC-STORE-005.md) 검색어 미리보기, [FUNC-STORE-016](FUNC-STORE-016.md) 최근 검색어·최근 본 가게
 - 후행: [FUNC-STORE-008](FUNC-STORE-008.md) 가게 상세 조회
-- 결합 API: 필터 선택지 [API-COMMON-001](../../../../../../../Downloads/docs/apis/common/API-COMMON-001.md), [API-COMMON-002](../../../../../../../Downloads/docs/apis/common/API-COMMON-002.md)
+- 결합 API: 필터 선택지 [API-COMMON-001](../../apis/common/API-COMMON-001.md), [API-COMMON-002](../../apis/common/API-COMMON-002.md)
 - 다른 기능의 책임:
   - 수상 필터의 수상 데이터: [FUNC-STORE-015](FUNC-STORE-015.md)
   - 랭킹 배지 값: [FUNC-RANKING-004](../ranking/FUNC-RANKING-004.md)

@@ -41,7 +41,7 @@
 ## 연관 기능
 - 선행: [FUNC-AWARD-001](FUNC-AWARD-001.md) BITE 100 선정 실행
 - 사용처: [FUNC-STORE-008](../store/FUNC-STORE-008.md), [FUNC-RANKING-003](../ranking/FUNC-RANKING-003.md), [FUNC-AWARD-002](FUNC-AWARD-002.md) 연도별 선정 명단 조회, 가게 목록·지도·검색(STORE)
-- 결합 계약: 가게 상세 API [API-STORE-005](../../../../../../../Downloads/docs/apis/store/API-STORE-005.md)와 storeCard의 `badges.bite100`은 같은 구조다.
+- 결합 계약: 가게 상세 API [API-STORE-005](../../apis/store/API-STORE-005.md)와 storeCard의 `badges.bite100`은 같은 구조다.
 - 다른 기능의 책임:
   - 랭킹 배지는 RANKING 도메인([FUNC-RANKING-004](../ranking/FUNC-RANKING-004.md)), 수상 태그는 ADMIN 도메인(store_award)의 책임이다.
 

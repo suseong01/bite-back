@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 회원(본인) |
 | 기능 목적 | 내 리뷰 지도(S13)에 처음 들어오면 리뷰를 쓴 가게를 지역(서울은 구, 그 외는 광역 시도)별로 묶어 묶음 원으로 보여 준다. 원에는 가게 수를 표시하고, hover(모바일은 탭) 시 지역의 가게 목록과 내 평균 별점을, 클릭 시 그 지역의 가게별 핀([FUNC-MYP-006](FUNC-MYP-006.md))으로 전환한다. 지역 전환은 지도 +/− 버튼과 핀치 줌으로 한다. |
-| 연결 API | [API-MYP-009](../../../../../../../Downloads/docs/apis/myp/API-MYP-009.md) |
+| 연결 API | [API-MYP-009](../../apis/myp/API-MYP-009.md) |
 
 ## 실행 조건
 - 시작 조건: 회원이 내 리뷰 지도(S13)를 열거나 연도·음식 종류 필터를 바꾼다(축소 배율일 때).
@@ -44,7 +44,7 @@
 ## 연관 기능
 - 선행: COMMON 도메인 지역 매핑(가게의 region_id 확정)
 - 후행: [FUNC-MYP-006](FUNC-MYP-006.md) 내 리뷰 지도 조회, [FUNC-MYP-008](FUNC-MYP-008.md) 평균 별점 요약
-- 결합 API: [API-MYP-009](../../../../../../../Downloads/docs/apis/myp/API-MYP-009.md) (GET /api/me/review-map/clusters). 응답 items[] = {regionId, regionName, lat, lng, storeCount, avgRating, stores[{storeId, name, myRating}]}
+- 결합 API: [API-MYP-009](../../apis/myp/API-MYP-009.md) (GET /api/me/review-map/clusters). 응답 items[] = {regionId, regionName, lat, lng, storeCount, avgRating, stores[{storeId, name, myRating}]}
 - 다른 기능의 책임:
   - 가게-지역 매핑과 좌표 확보는 COMMON·STORE 도메인이 맡는다.
   - 개별 핀과 말풍선 데이터는 [FUNC-MYP-006](FUNC-MYP-006.md)가 맡는다.

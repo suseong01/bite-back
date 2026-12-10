@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 비회원, 회원, 관리자 |
 | 기능 목적 | 미쉐린·블루리본 같은 외부 가이드 수상 이력을 관리자가 등록하고, 가게 카드와 상세에 태그로 보여 주며, 가게 목록에서 수상 가게만 모아 볼 수 있게 한다. |
-| 연결 API | [API-STORE-001](../../../../../../../Downloads/docs/apis/store/API-STORE-001.md), [API-ADMIN-007](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-007.md), [API-ADMIN-008](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-008.md) |
+| 연결 API | [API-STORE-001](../../apis/store/API-STORE-001.md), [API-ADMIN-007](../../apis/admin/API-ADMIN-007.md), [API-ADMIN-008](../../apis/admin/API-ADMIN-008.md) |
 
 ## 실행 조건
 - 시작 조건: 관리자의 수상 등록·삭제, 사용자의 가게 목록·상세 조회, 목록의 수상 필터 선택
@@ -38,7 +38,7 @@
 
 ## 연관 기능
 - 연계: [FUNC-STORE-004](FUNC-STORE-004.md) 가게 목록 조회, [FUNC-STORE-008](FUNC-STORE-008.md) 가게 상세 조회
-- 결합 API: [API-STORE-001](../../../../../../../Downloads/docs/apis/store/API-STORE-001.md)(`award` 필터), [API-ADMIN-007](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-007.md), [API-ADMIN-008](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-008.md)
+- 결합 API: [API-STORE-001](../../apis/store/API-STORE-001.md)(`award` 필터), [API-ADMIN-007](../../apis/admin/API-ADMIN-007.md), [API-ADMIN-008](../../apis/admin/API-ADMIN-008.md)
 - 다른 기능의 책임:
   - BITE 100 선정: AWARD 도메인
 

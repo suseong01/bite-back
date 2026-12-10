@@ -41,7 +41,7 @@
 ## 연관 기능
 - 선행: [FUNC-RANKING-002](FUNC-RANKING-002.md) 랭킹 산출
 - 사용처: [FUNC-STORE-008](../store/FUNC-STORE-008.md), [FUNC-RANKING-003](FUNC-RANKING-003.md) 랭킹 조회, 가게 목록·지도·검색(STORE), 내 맛집(MYP)
-- 결합 계약: 가게 상세 API [API-STORE-005](../../../../../../../Downloads/docs/apis/store/API-STORE-005.md)의 `badges.ranking`과 storeCard `badges.ranking`은 같은 구조 `{ regionName: String, categoryName: String, rank: Number }` 또는 `null`이다.
+- 결합 계약: 가게 상세 API [API-STORE-005](../../apis/store/API-STORE-005.md)의 `badges.ranking`과 storeCard `badges.ranking`은 같은 구조 `{ regionName: String, categoryName: String, rank: Number }` 또는 `null`이다.
 - 다른 기능의 책임:
   - BITE 100 배지는 AWARD 도메인, 수상 태그는 ADMIN 도메인(store_award)의 책임이다.
 

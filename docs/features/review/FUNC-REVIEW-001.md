@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 회원 |
 | 기능 목적 | 회원이 가게에 별점(1.0~5.0, 0.1 단위), 본문(1000자 이하), 먹은 메뉴(자유 입력), 특화 카테고리, 사진(최대 10장)을 남긴다. 방문 위치 인증([FUNC-REVIEW-011](FUNC-REVIEW-011.md))을 통과해야 등록되며, 한 회원은 한 가게에 리뷰를 하나만 쓴다. 리뷰는 다음 새벽 배치에서 가게 평점·랭킹·리뷰어 통계에 반영된다. |
-| 연결 API | [API-REVIEW-002](../../../../../../../Downloads/docs/apis/review/API-REVIEW-002.md) |
+| 연결 API | [API-REVIEW-002](../../apis/review/API-REVIEW-002.md) |
 
 ## 실행 조건
 - 시작 조건: 회원이 가게 상세(S04)에서 리뷰 쓰기를 눌러 리뷰 작성 화면(S08)에서 등록을 누른다.
@@ -51,7 +51,7 @@
 ## 연관 기능
 - 선행: [FUNC-REVIEW-002](FUNC-REVIEW-002.md) 리뷰 사진 업로드, [FUNC-REVIEW-011](FUNC-REVIEW-011.md) 방문 위치 인증
 - 후행: [FUNC-RANKING-006](../ranking/FUNC-RANKING-006.md), [FUNC-RANKING-007](../ranking/FUNC-RANKING-007.md), [FUNC-RANKING-010](../ranking/FUNC-RANKING-010.md), [FUNC-REVIEW-003](FUNC-REVIEW-003.md) 리뷰 수정
-- 결합 API: [API-REVIEW-002](../../../../../../../Downloads/docs/apis/review/API-REVIEW-002.md) (POST /api/stores/{storeId}/reviews)
+- 결합 API: [API-REVIEW-002](../../apis/review/API-REVIEW-002.md) (POST /api/stores/{storeId}/reviews)
 - 다른 기능의 책임:
   - 거리 계산과 인증 방식 판정은 [FUNC-REVIEW-011](FUNC-REVIEW-011.md)가 맡는다.
   - 특화 카테고리 최다 선택값을 가게에 반영하는 것은 배치(특화 카테고리 보정)가 맡는다.

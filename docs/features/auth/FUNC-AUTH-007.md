@@ -6,7 +6,7 @@
 | 기능 유형 | 자동 처리 |
 | 실행 주체 | 비회원 |
 | 기능 목적 | 구글 로그인 중, 구글 계정은 처음이지만 같은 이메일로 가입한 자체 계정이 있으면 새 회원을 만들지 않고 그 계정에 구글 계정을 연결한다. 한 사람이 계정을 두 개 갖게 되는 일을 막는다. 구글이 이메일 소유를 확인한 경우에만 연결한다. |
-| 연결 API | [API-AUTH-008](../../../../../../../Downloads/docs/apis/auth/API-AUTH-008.md) |
+| 연결 API | [API-AUTH-008](../../apis/auth/API-AUTH-008.md) |
 
 ## 실행 조건
 - 시작 조건: [FUNC-AUTH-006](FUNC-AUTH-006.md) 3단계에서 `social_account`를 찾지 못했을 때 자동으로 실행된다.
@@ -40,7 +40,7 @@
 ## 연관 기능
 - 선행: [FUNC-AUTH-006](FUNC-AUTH-006.md) 구글 로그인
 - 후행: [FUNC-AUTH-004](FUNC-AUTH-004.md) 토큰 재발급
-- 결합 API: [API-AUTH-008](../../../../../../../Downloads/docs/apis/auth/API-AUTH-008.md) 처리 순서 4단계
+- 결합 API: [API-AUTH-008](../../apis/auth/API-AUTH-008.md) 처리 순서 4단계
 - 다른 기능의 책임:
   - 구글 전용 회원의 이메일 로그인 추가: [FUNC-AUTH-010](FUNC-AUTH-010.md)
 

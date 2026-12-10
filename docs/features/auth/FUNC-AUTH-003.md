@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 비회원 |
 | 기능 목적 | 이메일과 비밀번호를 확인하고 Access Token(30분)과 Refresh Token(14일)을 발급한다. Access Token은 응답 본문으로, Refresh Token은 HttpOnly 쿠키로 준다. |
-| 연결 API | [API-AUTH-004](../../../../../../../Downloads/docs/apis/auth/API-AUTH-004.md) |
+| 연결 API | [API-AUTH-004](../../apis/auth/API-AUTH-004.md) |
 
 ## 실행 조건
 - 시작 조건: 로그인 화면(S10)에서 "로그인"을 누른다. 로그인이 필요한 동작을 하다 로그인 화면으로 온 경우도 같다.

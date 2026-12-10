@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 회원 |
 | 기능 목적 | MY에서 프로필 영역(팔로워·팔로잉 수)을 누르면 팔로우 목록 화면이 열리고, 팔로워 탭과 팔로잉 탭으로 회원 목록(프로필 사진, 닉네임, 리뷰 수, 팔로우 버튼)을 페이지 단위로 보여 준다. 웹은 MY 위 가운데 팝업, 모바일은 전체 화면이다. 상단에는 닉네임 검색칸([FUNC-FOLLOW-005](FUNC-FOLLOW-005.md))이 있다. |
-| 연결 API | [API-FOLLOW-003](../../../../../../../Downloads/docs/apis/follow/API-FOLLOW-003.md), [API-FOLLOW-004](../../../../../../../Downloads/docs/apis/follow/API-FOLLOW-004.md) |
+| 연결 API | [API-FOLLOW-003](../../apis/follow/API-FOLLOW-003.md), [API-FOLLOW-004](../../apis/follow/API-FOLLOW-004.md) |
 
 ## 실행 조건
 - 시작 조건: MY(S09)의 팔로워·팔로잉 수를 누름, 탭 전환, 스크롤로 다음 페이지 요청
@@ -43,7 +43,7 @@
 ## 연관 기능
 - 진입: MY 통계 [FUNC-MYP-011](../myp/FUNC-MYP-011.md)가 있는 MY 화면(S09)의 팔로워·팔로잉 수
 - 연계: [FUNC-FOLLOW-001](FUNC-FOLLOW-001.md) 팔로우·언팔로우, [FUNC-FOLLOW-005](FUNC-FOLLOW-005.md) 닉네임 검색
-- 결합 API: [API-FOLLOW-003](../../../../../../../Downloads/docs/apis/follow/API-FOLLOW-003.md), [API-FOLLOW-004](../../../../../../../Downloads/docs/apis/follow/API-FOLLOW-004.md)
+- 결합 API: [API-FOLLOW-003](../../apis/follow/API-FOLLOW-003.md), [API-FOLLOW-004](../../apis/follow/API-FOLLOW-004.md)
 - 다른 기능의 책임:
   - 팔로워·팔로잉 수 표시는 내 정보 조회(AUTH)의 책임이다.
 

@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 비회원, 회원 |
 | 기능 목적 | 모든 가게의 공개 리뷰를 최신순으로 보여 주는 피드다. 음식 기본 카테고리로 거를 수 있고, 로그인했으면 북마크 여부와 내 리뷰 여부를 함께 표시한다. 홈(S01)의 리뷰 영역과 리뷰 피드(S07)에서 쓴다. |
-| 연결 API | [API-REVIEW-007](../../../../../../../Downloads/docs/apis/review/API-REVIEW-007.md) |
+| 연결 API | [API-REVIEW-007](../../apis/review/API-REVIEW-007.md) |
 
 ## 실행 조건
 - 시작 조건: 리뷰 피드(S07)나 홈(S01) 리뷰 영역을 열거나, 카테고리 필터·페이지를 바꾼다.
@@ -40,7 +40,7 @@
 ## 연관 기능
 - 연관: [FUNC-REVIEW-008](FUNC-REVIEW-008.md) 실시간 리뷰 띠(홈 실시간 띠), [FUNC-FOLLOW-004](../follow/FUNC-FOLLOW-004.md)(팔로우 관련 피드)
 - 후행: 리뷰 상세, 가게 상세, 타인 프로필 이동
-- 결합 API: [API-REVIEW-007](../../../../../../../Downloads/docs/apis/review/API-REVIEW-007.md) (GET /api/reviews)
+- 결합 API: [API-REVIEW-007](../../apis/review/API-REVIEW-007.md) (GET /api/reviews)
 - 다른 기능의 책임: 팔로우한 사람 리뷰 모아 보기는 FOLLOW 도메인이 맡는다.
 
 ## 수용 기준

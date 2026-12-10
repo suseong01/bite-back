@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 비회원, 회원 |
 | 기능 목적 | 홈(S01) 하단에 자동으로 흐르는 리뷰 띠를 보여 준다. 홈이 열려 있는 동안 30초마다 마지막으로 받은 리뷰 ID 이후의 새 공개 리뷰만 받아 띠 앞에 붙인다(폴링). 작성자 프로필 사진·닉네임·가게명·별점·본문 앞부분이 보인다. |
-| 연결 API | [API-REVIEW-008](../../../../../../../Downloads/docs/apis/review/API-REVIEW-008.md) |
+| 연결 API | [API-REVIEW-008](../../apis/review/API-REVIEW-008.md) |
 
 ## 실행 조건
 - 시작 조건: 홈(S01) 진입 시 1회, 이후 30초마다 호출한다. 탭이 백그라운드면 멈춘다.
@@ -41,7 +41,7 @@
 ## 연관 기능
 - 연관: [FUNC-REVIEW-006](FUNC-REVIEW-006.md) 전체 리뷰 피드
 - 후행: 리뷰 상세
-- 결합 API: [API-REVIEW-008](../../../../../../../Downloads/docs/apis/review/API-REVIEW-008.md) (GET /api/reviews/live)
+- 결합 API: [API-REVIEW-008](../../apis/review/API-REVIEW-008.md) (GET /api/reviews/live)
 - 다른 기능의 책임: 홈의 나머지 영역(랭킹·트렌드)은 RANKING 도메인이 맡는다.
 
 ## 수용 기준

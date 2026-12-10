@@ -6,7 +6,7 @@
 | 기능 유형 | 배치·예약 처리 |
 | 실행 주체 | System |
 | 기능 목적 | 기본 카테고리보다 좁은 특화 카테고리(라멘, 국밥, 오마카세 등)를 가게에 지정한다. 1차로 동기화 때 가게 이름 키워드로 정하고, 2차로 일일 배치 마지막 단계에서 리뷰 작성자가 고른 특화 카테고리의 다수결로 보정한다. |
-| 연결 API | [API-COMMON-001](../../../../../../../Downloads/docs/apis/common/API-COMMON-001.md) |
+| 연결 API | [API-COMMON-001](../../apis/common/API-COMMON-001.md) |
 
 ## 실행 조건
 - 시작 조건: ① 가게 동기화(1차, 이름 키워드), ② 일일 배치 마지막 단계(2차, 리뷰 보정)
@@ -44,7 +44,7 @@
 ## 연관 기능
 - 선행: [FUNC-COMMON-001](FUNC-COMMON-001.md) 기본 카테고리 매핑, REVIEW 도메인 리뷰 작성
 - 후행: 다음 날 랭킹 산출([FUNC-RANKING-002](../ranking/FUNC-RANKING-002.md))
-- 결합 API: [API-COMMON-001](../../../../../../../Downloads/docs/apis/common/API-COMMON-001.md)(선택지 트리)
+- 결합 API: [API-COMMON-001](../../apis/common/API-COMMON-001.md)(선택지 트리)
 - 다른 기능의 책임:
   - 리뷰에서 특화 카테고리 받기: REVIEW 도메인 리뷰 작성
 

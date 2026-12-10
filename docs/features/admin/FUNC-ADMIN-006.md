@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 관리자 |
 | 기능 목적 | 공공데이터는 폐업 반영이 늦고, 일부 가게는 좌표 변환이나 카카오 장소 매칭에 실패한다. 관리자는 회원이 보낸 가게 신고(폐업 신고, 정보 수정 요청)를 확인해 확정·기각하고, 좌표가 없거나 매칭이 안 된 가게를 모아 위도·경도와 카카오 장소를 직접 보정한다. 폐업 확정은 가게를 지우지 않고 상태만 CLOSED로 바꿔 리뷰·찜·랭킹 이력을 보존한다. 좌표를 보정한 가게는 지도·내 주변 검색과 리뷰 위치 인증 대상이 된다. |
-| 연결 API | [API-ADMIN-003](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-003.md), [API-ADMIN-004](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-004.md), [API-ADMIN-005](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-005.md), [API-ADMIN-006](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-006.md) |
+| 연결 API | [API-ADMIN-003](../../apis/admin/API-ADMIN-003.md), [API-ADMIN-004](../../apis/admin/API-ADMIN-004.md), [API-ADMIN-005](../../apis/admin/API-ADMIN-005.md), [API-ADMIN-006](../../apis/admin/API-ADMIN-006.md) |
 
 ## 실행 조건
 - 시작 조건: 관리자가 관리자 화면(S12)의 가게 신고 관리 또는 가게 위치 보정 메뉴에 들어간다.
@@ -18,16 +18,16 @@
 
 ## 기본 처리 흐름
 **A. 가게 신고 처리**
-1. 신고 목록을 연다. 기본은 PENDING, 오래된 순이다([API-ADMIN-003](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-003.md)).
+1. 신고 목록을 연다. 기본은 PENDING, 오래된 순이다([API-ADMIN-003](../../apis/admin/API-ADMIN-003.md)).
 2. 신고 내용과 가게 정보를 확인하고 확정 또는 기각을 고른다.
-3. 서버는 한 트랜잭션에서 `status='PENDING'`인 경우에만 신고 상태·처리자·처리 시각을 바꾼다([API-ADMIN-004](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-004.md)).
+3. 서버는 한 트랜잭션에서 `status='PENDING'`인 경우에만 신고 상태·처리자·처리 시각을 바꾼다([API-ADMIN-004](../../apis/admin/API-ADMIN-004.md)).
 4. 폐업 신고(`CLOSED`)를 확정하면 가게를 `status=CLOSED`, `closed_at`=처리일로 바꾸고, 같은 가게의 다른 PENDING 폐업 신고도 함께 확정한다.
 5. 정보 수정 요청(`INFO_EDIT`)은 확정해도 신고 상태만 바꾼다. 좌표 문제면 B 흐름으로 고친다.
 
 **B. 좌표 보정**
-1. 보정 대상 목록을 연다. 좌표 상태가 MISSING·FAILED이거나 카카오 매칭이 PENDING·NONE인 가게가 나온다([API-ADMIN-005](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-005.md)).
+1. 보정 대상 목록을 연다. 좌표 상태가 MISSING·FAILED이거나 카카오 매칭이 PENDING·NONE인 가게가 나온다([API-ADMIN-005](../../apis/admin/API-ADMIN-005.md)).
 2. 관리자가 주소를 보고 지도에서 위치를 찾아 위도·경도(필요하면 카카오 장소 ID)를 입력한다.
-3. 서버는 `lat`, `lng`, `geocode_status=OK`, `location_fixed_at`=현재 시각을 저장하고, `kakaoPlaceId`가 있으면 `kakao_place_id`, `kakao_place_url`, `kakao_match_status=MATCHED`도 저장한다([API-ADMIN-006](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-006.md)).
+3. 서버는 `lat`, `lng`, `geocode_status=OK`, `location_fixed_at`=현재 시각을 저장하고, `kakaoPlaceId`가 있으면 `kakao_place_id`, `kakao_place_url`, `kakao_match_status=MATCHED`도 저장한다([API-ADMIN-006](../../apis/admin/API-ADMIN-006.md)).
 4. 보정한 가게는 바로 지도·내 주변 조회 대상이 된다(OPEN 가게만).
 
 ## 대체 및 예외 흐름
@@ -60,10 +60,10 @@
 - 선행(매칭 실패 발생): [FUNC-STORE-001](../store/FUNC-STORE-001.md), [FUNC-STORE-012](../store/FUNC-STORE-012.md)
 - 후행: [FUNC-STORE-002](../store/FUNC-STORE-002.md)(폐업 가게 처리), [FUNC-STORE-010](../store/FUNC-STORE-010.md)
 - 결합 API:
-  - [API-ADMIN-003](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-003.md) `GET /api/admin/store-reports`
-  - [API-ADMIN-004](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-004.md) `PATCH /api/admin/store-reports/{reportId}` `{ status }`
-  - [API-ADMIN-005](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-005.md) `GET /api/admin/stores/unmatched`
-  - [API-ADMIN-006](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-006.md) `PATCH /api/admin/stores/{storeId}/location` `{ lat, lng, kakaoPlaceId? }`
+  - [API-ADMIN-003](../../apis/admin/API-ADMIN-003.md) `GET /api/admin/store-reports`
+  - [API-ADMIN-004](../../apis/admin/API-ADMIN-004.md) `PATCH /api/admin/store-reports/{reportId}` `{ status }`
+  - [API-ADMIN-005](../../apis/admin/API-ADMIN-005.md) `GET /api/admin/stores/unmatched`
+  - [API-ADMIN-006](../../apis/admin/API-ADMIN-006.md) `PATCH /api/admin/stores/{storeId}/location` `{ lat, lng, kakaoPlaceId? }`
 - 다른 기능의 책임:
   - 신고 접수와 중복 신고 방지(`REPORT_ALREADY_EXISTS`)는 [FUNC-STORE-013](../store/FUNC-STORE-013.md)의 책임이다.
   - 폐업 가게의 노출 제외 규칙은 STORE 도메인의 책임이다.

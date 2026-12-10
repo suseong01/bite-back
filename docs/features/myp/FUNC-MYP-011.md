@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 회원(본인) |
 | 기능 목적 | MY(S09) 평균 평점 카드에 내 평균 별점(소수 둘째 자리, 예 3.54), BITE 평균(전체 공개 리뷰 단순 평균)과의 차이, 0.5점 단위 8칸 별점 분포를 보여 준다. 막대를 누르면 그 구간의 내 리뷰 목록으로 이동한다. 내가 다른 사람보다 후한지 박한지 알 수 있게 하는 것이 목적이다. |
-| 연결 API | [API-MYP-012](../../../../../../../Downloads/docs/apis/myp/API-MYP-012.md) |
+| 연결 API | [API-MYP-012](../../apis/myp/API-MYP-012.md) |
 
 ## 실행 조건
 - 시작 조건: 회원이 MY(S09)를 열어 평균 평점 카드가 보인다. 막대를 누르면 구간 리뷰 목록으로 이동한다.
@@ -45,8 +45,8 @@
 - 선행: REVIEW 도메인 리뷰 작성, [FUNC-RANKING-006](../ranking/FUNC-RANKING-006.md) (reviewer_stat 계산)
 - 후행: REVIEW 도메인 내 리뷰 목록(구간 필터)
 - 결합 API:
-  - [API-MYP-012](../../../../../../../Downloads/docs/apis/myp/API-MYP-012.md) (GET /api/me/rating-stats)
-  - 구간 리뷰 목록: [API-REVIEW-009](../../../../../../../Downloads/docs/apis/review/API-REVIEW-009.md)의 ratingMin·ratingMax
+  - [API-MYP-012](../../apis/myp/API-MYP-012.md) (GET /api/me/rating-stats)
+  - 구간 리뷰 목록: [API-REVIEW-009](../../apis/review/API-REVIEW-009.md)의 ratingMin·ratingMax
 - 다른 기능의 책임:
   - 리뷰 숨김은 ADMIN 도메인 신고 처리가 맡는다.
   - 가게별 가중 평점과 분포는 RANKING 도메인 배치가 맡는다.

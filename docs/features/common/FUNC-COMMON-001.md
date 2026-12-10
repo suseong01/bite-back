@@ -6,7 +6,7 @@
 | 기능 유형 | 배치·예약 처리 |
 | 실행 주체 | System |
 | 기능 목적 | 공공데이터의 업태구분명(한식, 중국식, 경양식, 분식, 호프/통닭 등)을 BITE 기본 카테고리 9종(한식·중식·일식·양식·분식·카페·패스트푸드·주점·기타) 중 하나로 바꿔 모든 가게에 정확히 하나씩 지정한다. 목록 필터, 랭킹 카테고리 탭, 지도 핀 모양의 기준이 된다. |
-| 연결 API | [API-COMMON-001](../../../../../../../Downloads/docs/apis/common/API-COMMON-001.md) |
+| 연결 API | [API-COMMON-001](../../apis/common/API-COMMON-001.md) |
 
 ## 실행 조건
 - 시작 조건: 가게 동기화 배치에서 신규 가게이거나 업태구분명이 바뀐 가게를 처리할 때
@@ -35,7 +35,7 @@
 ## 연관 기능
 - 선행: [FUNC-STORE-001](../store/FUNC-STORE-001.md)
 - 후행: [FUNC-COMMON-002](FUNC-COMMON-002.md) 특화 카테고리 지정
-- 결합 API: [API-COMMON-001](../../../../../../../Downloads/docs/apis/common/API-COMMON-001.md)
+- 결합 API: [API-COMMON-001](../../apis/common/API-COMMON-001.md)
 - 다른 기능의 책임:
   - 특화 카테고리 지정: [FUNC-COMMON-002](FUNC-COMMON-002.md)
 

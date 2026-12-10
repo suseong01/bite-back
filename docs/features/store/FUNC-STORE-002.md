@@ -40,7 +40,7 @@
 ## 연관 기능
 - 선행: [FUNC-STORE-001](FUNC-STORE-001.md) 가게 데이터 동기화(일 1회 배치), [FUNC-STORE-013](FUNC-STORE-013.md) 폐업 신고
 - 후행: [FUNC-RANKING-001](../ranking/FUNC-RANKING-001.md)(랭킹 후보 선정)
-- 결합 API: [API-STORE-005](../../../../../../../Downloads/docs/apis/store/API-STORE-005.md)의 `status`, `closedAt`, [API-ADMIN-004](../../../../../../../Downloads/docs/apis/admin/API-ADMIN-004.md)(폐업 신고 처리)
+- 결합 API: [API-STORE-005](../../apis/store/API-STORE-005.md)의 `status`, `closedAt`, [API-ADMIN-004](../../apis/admin/API-ADMIN-004.md)(폐업 신고 처리)
 - 다른 기능의 책임:
   - 리뷰 작성 차단: REVIEW 도메인 리뷰 작성 기능
   - 찜 차단: MYP 도메인 찜 기능

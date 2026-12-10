@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 비회원, 회원 |
 | 기능 목적 | 사용자가 지역과 카테고리(전체·기본·특화)를 골라 실시간 랭킹 Top10 또는 Top100을 본다. 각 항목은 순위, 순위 변동(▲▼·NEW), 가게 카드(이름·카테고리·지역·대표 사진·가중 평점·리뷰 수·배지)를 보여 주고, 항목을 누르면 가게 상세로 간다. 홈은 Top10 카드, 랭킹 화면은 Top100 목록을 쓴다. |
-| 연결 API | [API-RANKING-001](../../../../../../../Downloads/docs/apis/ranking/API-RANKING-001.md) |
+| 연결 API | [API-RANKING-001](../../apis/ranking/API-RANKING-001.md) |
 
 ## 실행 조건
 - 시작 조건: 홈(S01) 진입, 랭킹 화면(S05) 진입, 지역·카테고리 탭 변경
@@ -41,13 +41,13 @@
 ## 권한 및 UI 처리
 - 비회원·회원 모두 같은 결과를 본다. 로그인 여부로 응답이 달라지지 않는다.
 - 화면: 순위 숫자, 변동 표시(양수 ▲n, 음수 ▼n, 0은 "-", NEW), 가게 카드. 상단에 "{기준일} 기준, 매일 새벽 갱신"을 표시한다.
-- 지역 탭은 공통 지역 목록([API-COMMON-002](../../../../../../../Downloads/docs/apis/common/API-COMMON-002.md)), 카테고리 탭은 공통 카테고리 목록([API-COMMON-001](../../../../../../../Downloads/docs/apis/common/API-COMMON-001.md))을 쓴다.
+- 지역 탭은 공통 지역 목록([API-COMMON-002](../../apis/common/API-COMMON-002.md)), 카테고리 탭은 공통 카테고리 목록([API-COMMON-001](../../apis/common/API-COMMON-001.md))을 쓴다.
 
 ## 연관 기능
 - 선행: [FUNC-RANKING-002](FUNC-RANKING-002.md) 랭킹 산출
 - 연계: [FUNC-RANKING-004](FUNC-RANKING-004.md) 랭킹 배지, [FUNC-AWARD-003](../award/FUNC-AWARD-003.md)
 - 후행: 가게 상세 [FUNC-STORE-008](../store/FUNC-STORE-008.md)
-- 결합 API: [API-RANKING-001](../../../../../../../Downloads/docs/apis/ranking/API-RANKING-001.md) (`GET /api/rankings`)
+- 결합 API: [API-RANKING-001](../../apis/ranking/API-RANKING-001.md) (`GET /api/rankings`)
 - 결합 계약: 응답 `items[].store`는 storeCard 구조를 그대로 쓴다. 가게 상세로 넘길 때 `storeId`를 그대로 넘긴다.
 - 다른 기능의 책임:
   - 순위 계산·저장은 [FUNC-RANKING-002](FUNC-RANKING-002.md), 배지 구성은 [FUNC-RANKING-004](FUNC-RANKING-004.md)와 AWARD 도메인의 책임이다.

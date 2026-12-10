@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 회원 |
 | 기능 목적 | 회원이 관심 있는 리뷰어를 팔로우하거나 취소한다. 팔로우 관계는 `member_follow` 한 행으로 저장되며, 팔로워 수는 다음 날 배치에서 리뷰어 가중치(팔로워 보정 1.0~1.5)에 반영되어 가게 가중 평점에 영향을 준다. 팔로우 목록 화면과 닉네임 검색 결과의 버튼이 같은 API를 쓴다. |
-| 연결 API | [API-FOLLOW-001](../../../../../../../Downloads/docs/apis/follow/API-FOLLOW-001.md), [API-FOLLOW-002](../../../../../../../Downloads/docs/apis/follow/API-FOLLOW-002.md) |
+| 연결 API | [API-FOLLOW-001](../../apis/follow/API-FOLLOW-001.md), [API-FOLLOW-002](../../apis/follow/API-FOLLOW-002.md) |
 
 ## 실행 조건
 - 시작 조건: 팔로우 목록 화면(S14)이나 검색 결과에서 팔로우/팔로잉 버튼을 누름
@@ -53,7 +53,7 @@
 - 진입: [FUNC-FOLLOW-002](FUNC-FOLLOW-002.md) 팔로워·팔로잉 목록, [FUNC-FOLLOW-005](FUNC-FOLLOW-005.md) 닉네임 검색
 - 후행: [FUNC-RANKING-006](../ranking/FUNC-RANKING-006.md) (팔로워 보정)
 - 연계: [FUNC-AUTH-011](../auth/FUNC-AUTH-011.md)
-- 결합 API: [API-FOLLOW-001](../../../../../../../Downloads/docs/apis/follow/API-FOLLOW-001.md), [API-FOLLOW-002](../../../../../../../Downloads/docs/apis/follow/API-FOLLOW-002.md)
+- 결합 API: [API-FOLLOW-001](../../apis/follow/API-FOLLOW-001.md), [API-FOLLOW-002](../../apis/follow/API-FOLLOW-002.md)
 - 결합 계약: 응답은 둘 다 `data: null`. 화면은 응답 본문이 아니라 성공 여부로 버튼을 바꾼다.
 - 다른 기능의 책임:
   - 팔로워 수의 가중치 반영은 RANKING 도메인([FUNC-RANKING-006](../ranking/FUNC-RANKING-006.md))의 책임이다.

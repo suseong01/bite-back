@@ -6,7 +6,7 @@
 | 기능 유형 | 사용자 실행 |
 | 실행 주체 | 회원(본인) |
 | 기능 목적 | 회원이 저장한 가고 싶은 곳을 해제(삭제)하거나 이유 메모를 바꾸거나 지운다. 본인 기록만 다룰 수 있고, 다른 회원의 기록은 존재 자체를 드러내지 않는다. |
-| 연결 API | [API-MYP-003](../../../../../../../Downloads/docs/apis/myp/API-MYP-003.md), [API-MYP-004](../../../../../../../Downloads/docs/apis/myp/API-MYP-004.md) |
+| 연결 API | [API-MYP-003](../../apis/myp/API-MYP-003.md), [API-MYP-004](../../apis/myp/API-MYP-004.md) |
 
 ## 실행 조건
 - 시작 조건: 회원이 가게 상세(S04)에서 저장(하트)을 다시 누르거나, MY(S09) "가고 싶은 곳" 항목에서 삭제·메모 편집을 누른다.
@@ -51,8 +51,8 @@
 - 선행: [FUNC-MYP-001](FUNC-MYP-001.md) 가게 저장 (wishId 발급)
 - 후행: [FUNC-MYP-003](FUNC-MYP-003.md) 저장 목록, [FUNC-MYP-004](FUNC-MYP-004.md) 저장 지도 핀 표시 결과에 반영
 - 결합 API:
-  - 메모 수정: [API-MYP-003](../../../../../../../Downloads/docs/apis/myp/API-MYP-003.md) (PATCH /api/me/wishes/{wishId})
-  - 해제: [API-MYP-004](../../../../../../../Downloads/docs/apis/myp/API-MYP-004.md) (DELETE /api/me/wishes/{wishId})
+  - 메모 수정: [API-MYP-003](../../apis/myp/API-MYP-003.md) (PATCH /api/me/wishes/{wishId})
+  - 해제: [API-MYP-004](../../apis/myp/API-MYP-004.md) (DELETE /api/me/wishes/{wishId})
   - wishId는 가게 상세 my.wishId 또는 저장 목록 items[].wishId에서 얻는다.
 - 다른 기능의 책임:
   - 저장 생성과 중복 방지는 [FUNC-MYP-001](FUNC-MYP-001.md)가 맡는다.

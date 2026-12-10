@@ -6,7 +6,7 @@
 | 기능 유형 | 조회 |
 | 실행 주체 | 회원(본인) |
 | 기능 목적 | 내가 쓴 리뷰를 카드(가게명·종류·지역·작성일·별점·글·사진)로 보여 주고, 연도·음식 종류·별점 구간 필터와 최신순·별점순 정렬, 수정·삭제 버튼을 제공한다. 가게명 옆 화살표는 가게 상세로, 핀 아이콘은 지도에서 보기([FUNC-MYP-009](../myp/FUNC-MYP-009.md))로 이동한다. 관리자가 숨긴 내 리뷰도 상태 표시와 함께 보여 준다. |
-| 연결 API | [API-REVIEW-009](../../../../../../../Downloads/docs/apis/review/API-REVIEW-009.md) |
+| 연결 API | [API-REVIEW-009](../../apis/review/API-REVIEW-009.md) |
 
 ## 실행 조건
 - 시작 조건: 회원이 내 리뷰 화면(S13)을 열거나, MY(S09) 별점 분포 막대를 누르거나, 필터·정렬·페이지를 바꾼다.
@@ -45,7 +45,7 @@
 - 선행: [FUNC-REVIEW-001](FUNC-REVIEW-001.md) 리뷰 작성
 - 후행: [FUNC-MYP-009](../myp/FUNC-MYP-009.md), [FUNC-REVIEW-003](FUNC-REVIEW-003.md) 리뷰 수정, [FUNC-REVIEW-004](FUNC-REVIEW-004.md) 리뷰 삭제
 - 연관: [FUNC-MYP-011](../myp/FUNC-MYP-011.md)(분포 막대 → 별점 구간 필터)
-- 결합 API: [API-REVIEW-009](../../../../../../../Downloads/docs/apis/review/API-REVIEW-009.md) (GET /api/me/reviews)
+- 결합 API: [API-REVIEW-009](../../apis/review/API-REVIEW-009.md) (GET /api/me/reviews)
 - 다른 기능의 책임: 타인의 리뷰 목록은 FOLLOW 도메인 리뷰어 프로필([FUNC-FOLLOW-003](../follow/FUNC-FOLLOW-003.md), 확장)이 맡는다.
 
 ## 수용 기준

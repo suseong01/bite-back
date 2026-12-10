@@ -15,7 +15,7 @@
 
 ## 기본 처리 흐름
 1. 카카오 SDK를 불러와 지도를 만든다. 첫 중심은 내 위치(허용 시) 또는 서울시청이다.
-2. 지도 이동이 끝나면(idle) 화면 범위로 [API-STORE-003](../../../../../../../Downloads/docs/apis/store/API-STORE-003.md)를 부른다.
+2. 지도 이동이 끝나면(idle) 화면 범위로 [API-STORE-003](../../apis/store/API-STORE-003.md)를 부른다.
 3. 응답의 위경도로 핀을 찍는다. 핀 모양은 기본 카테고리, 랭킹 가게는 강조 핀을 쓴다.
 4. 확대 수준이 낮아 핀이 겹치면 카카오 클러스터러로 묶는다.
 5. 핀을 누르면 하단 카드(이름, 평점, 카테고리)를 띄우고, 카드를 누르면 상세로 간다.
@@ -37,7 +37,7 @@
 ## 연관 기능
 - 선행: [FUNC-STORE-006](FUNC-STORE-006.md) 지도 범위 조회
 - 연계: MYP 도메인 내 맛집 지도·내 리뷰 지도
-- 결합 API: [API-STORE-003](../../../../../../../Downloads/docs/apis/store/API-STORE-003.md), [API-MYP-005](../../../../../../../Downloads/docs/apis/myp/API-MYP-005.md), [API-MYP-010](../../../../../../../Downloads/docs/apis/myp/API-MYP-010.md)
+- 결합 API: [API-STORE-003](../../apis/store/API-STORE-003.md), [API-MYP-005](../../apis/myp/API-MYP-005.md), [API-MYP-010](../../apis/myp/API-MYP-010.md)
 - 다른 기능의 책임:
   - 범위 안 가게 조회: [FUNC-STORE-006](FUNC-STORE-006.md)
 
