@@ -1,7 +1,7 @@
 # API 공통 규약
 
 > 모든 API에 적용하는 규칙이다. API마다 다른 내용은 `docs/apis/<도메인>/API-<도메인>-<번호>.md`에 있다.
-> 도메인 전용 에러 코드는 `docs/apis/<도메인>/error-code.md`에 있다.
+> 도메인 전용 에러 코드는 `docs/apis/<도메인>/error-codes.md`에 있다.
 
 ## 요청
 - 모든 경로는 `/api`로 시작한다 (예: `/api/me`). 예외는 아래 "예외 경로"의 구글 로그인 시작·콜백뿐이다.
@@ -19,7 +19,7 @@
 ### 예외 경로
 | 경로 | 다른 점 |
 | --- | --- |
-| 구글 로그인 시작 `/oauth2/authorization/google`, 콜백 `/login/oauth2/code/google` | Spring Security 기본 경로를 그대로 쓴다. `/api`로 시작하지 않고 JSON 대신 `302`로 화면을 이동한다. 로그인 성공 시 Refresh 쿠키를 심고 화면(`/oauth/callback`)으로 보낸 뒤, 화면이 `POST /api/auth/refresh`로 Access를 받는다(URL에 토큰을 싣지 않음). 실패 코드와 처리는 `docs/apis/auth/error-code.md`를 따른다. |
+| 구글 로그인 시작 `/oauth2/authorization/google`, 콜백 `/login/oauth2/code/google` | Spring Security 기본 경로를 그대로 쓴다. `/api`로 시작하지 않고 JSON 대신 `302`로 화면을 이동한다. 로그인 성공 시 Refresh 쿠키를 심고 화면(`/oauth/callback`)으로 보낸 뒤, 화면이 `POST /api/auth/refresh`로 Access를 받는다(URL에 토큰을 싣지 않음). 실패 코드와 처리는 `docs/apis/auth/error-codes.md`를 따른다. |
 
 ### ID·시각 형식
 | 항목 | 형식 | 예시 |
@@ -124,10 +124,10 @@
 - 다른 사용자의 비공개 데이터(내 맛집 기록, 내 정보, 내 신고 등)에 접근하면 `<대상>_NOT_FOUND` 404로 응답한다. `403`을 보내면 해당 ID의 데이터가 있다는 사실이 드러나기 때문이다.
 - 예외: 누구나 볼 수 있는 리뷰를 다른 사람이 수정·삭제하면 숨길 이유가 없어 `403 FORBIDDEN`으로 응답한다.
 - 이미 정한 코드의 의미는 바꾸지 않는다. 의미가 다르면 새 코드를 만든다.
-- 에러 코드 표(이 파일과 `docs/apis/<도메인>/error-code.md`)에 없는 코드는 쓰지 않는다. 새 코드가 필요하면 표에 먼저 추가한 다음 API 명세에 적는다.
+- 에러 코드 표(이 파일과 `docs/apis/<도메인>/error-codes.md`)에 없는 코드는 쓰지 않는다. 새 코드가 필요하면 표에 먼저 추가한 다음 API 명세에 적는다.
 - 코드를 추가·변경할 때는 표와 Java enum을 같은 PR에서 함께 고친다.
-  - 공통 코드: 이 파일의 표 ↔ `global/error/GlobalErrorCode`
-  - 도메인 코드: `docs/apis/<도메인>/error-code.md` ↔ `domain/<도메인>/exception/<Domain>ErrorCode`
+  - 공통 코드: 이 파일의 표 ↔ `global/exception/GlobalErrorCode`
+  - 도메인 코드: `docs/apis/<도메인>/error-codes.md` ↔ `<도메인>/exception/<Domain>ErrorCode`
 - API 명세에는 그 API에서 나는 에러 코드 이름만 적는다(HTTP 상태, 메시지, 발생 상황은 표에서만 관리). 아래 공통 코드는 API 명세에 적지 않아도 해당 API에서 발생한다.
   - 인증이 필요한 API: `UNAUTHORIZED`, `TOKEN_EXPIRED`, `MEMBER_SANCTIONED`(제재 중인 회원이 글·기록을 쓰는 API에만 적음)
   - 관리자 API: `FORBIDDEN`
