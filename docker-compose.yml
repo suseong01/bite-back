@@ -20,8 +20,8 @@ services:
       - "127.0.0.1:${DB_PORT:-3306}:3306"
     volumes:
       - mysql_data:/var/lib/mysql
-      # ERD 확정 후 DDL을 db/schema.sql 로 두면 최초 실행 때 자동 적용됨 (volume 이 비어 있을 때만)
-      # - ./db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      # 최초 실행 때 db/schema.sql 자동 적용 (volume 이 비어 있을 때만)
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
     healthcheck:
       # $$ 는 compose 가 아니라 컨테이너 안의 셸이 환경변수를 읽게 함
       test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u root -p$$MYSQL_ROOT_PASSWORD --silent"]
