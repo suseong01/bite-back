@@ -26,7 +26,7 @@ BITE의 백엔드. 방문한 사람만 리뷰를 쓸 수 있는 맛집 리뷰 �
 | API 명세에 적힌 에러 코드를 구현할 때 | 그 코드가 있는 `docs/apis/<도메인>/error-codes.md`. 어느 도메인 파일인지 모르면 코드 이름으로 `docs/apis/` 아래 `error-codes.md`들을 검색한다 |
 - `docs/features/`, `docs/apis/` 폴더 전체는 읽지 않는다. 이슈에 적힌 ID의 파일과 필요한 도메인의 `error-codes.md`만 읽고, 파일이 없으면 추측하지 말고 묻는다. 폴더 이름은 ID의 도메인을 소문자로 쓴다. 예: `FUNC-AUTH-001` → `docs/features/auth/FUNC-AUTH-001.md`
 - 도메인은 `auth`, `store`, `myp`(마이페이지), `review`, `ranking`, `award`, `follow`, `admin`, `common` 9개다. `common`도 하나의 도메인이다.
-- 루트 패키지 `com.suseong01.bite`, 도메인형 구조 `<도메인>/{controller,service,mapper,dto}` + 도메인이 아닌 설정·예외·응답 같은 공통 코드는 `global/` (자세한 규칙은 `docs/architecture.md`)
+- 루트 패키지 `com.suseong01.bite`, 도메인형 구조 `domain/<도메인>/{controller,service,mapper,dto,facade,exception}` + 도메인이 아닌 설정·예외·응답 같은 공통 코드는 `global/` (자세한 규칙은 `docs/architecture.md`)
 - MyBatis XML 매퍼는 `src/main/resources/mapper/<도메인>/`에 둔다.
 
 ## 코드 스타일

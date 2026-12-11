@@ -1,7 +1,7 @@
 # 아키텍처 규칙
 
 모듈러 모놀리스. 배포는 Spring Boot 하나, 내부는 도메인 단위. **모듈 하나 = 도메인 하나.**
-루트 패키지 `com.suseong01.bite` 아래에 `<도메인>` 9개와 `global`을 둔다. 이 규칙과 다르게 해야 하면 구현 전에 사람에게 묻는다.
+루트 패키지 `com.suseong01.bite` 아래에 `domain/<도메인>` 9개와 `global`을 둔다. 이 규칙과 다르게 해야 하면 구현 전에 사람에게 묻는다.
 
 ## 도메인 소유권 (이 데이터·기능은 어느 도메인 것인가)
 새 클래스를 어디에 둘지, 데이터를 어디서 가져올지 정할 때 쓴다. 코드만 봐서는 알 수 없다.
@@ -67,13 +67,14 @@ public class ReviewService {
 
 ```text
 src/main/java/com/suseong01/bite/
-├── <도메인>/
-│   ├── controller/
-│   ├── service/
-│   ├── mapper/
-│   ├── dto/
-│   ├── facade/
-│   └── exception/
+├── domain/
+│   └── <도메인>/
+│       ├── controller/
+│       ├── service/
+│       ├── mapper/
+│       ├── dto/
+│       ├── facade/
+│       └── exception/
 └── global/
     ├── config/
     ├── security/
