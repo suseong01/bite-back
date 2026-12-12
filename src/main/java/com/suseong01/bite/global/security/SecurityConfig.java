@@ -39,7 +39,7 @@ public class SecurityConfig {
 				// 회원가입: 가입 전이라 로그인 불가
 				.requestMatchers(HttpMethod.POST, "/api/members")
 				.permitAll()
-				// // 이메일·닉네임 중복 확인: 가입 화면에서 사용
+				// 이메일·닉네임 중복 확인: 가입 화면에서 사용
 				.requestMatchers(HttpMethod.GET, "/api/members/check-email", "/api/members/check-nickname")
 				.permitAll()
 				// 로그인, 토큰 재발급, 로그아웃: 인증 수단 자체라 열어둠
